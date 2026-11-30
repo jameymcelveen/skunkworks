@@ -1,55 +1,65 @@
-# Rejected  (45)
+# Rejected  (50)
 
-Generated 2026-11-27 19:34 UTC. Audit trail for the three-line filter.
+Generated 2026-11-30 23:31 UTC. Audit trail for the three-line filter.
 If something good is in here, the filter is wrong. Fix `profile.jsonc`, not the posting.
 
-## location  (42)
+## location  (43)
 
-- **Creative Force** : Produktspezialist:in (German-speaking) <br> `location: onsite in Europe, EMEA, Germany, European timezones, not remote and not in range` <br> https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
-- **Snowflake** : Partner Sales Manager - EMEA Central (Easte… <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198
-- **Snowflake** : District Manager, Majors Financial Services <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196
-- **Rubrik Job Board** : MSP Account Executive - DACH <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195
-- **ElevenLabs** : Account Manager - UK/I <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194
-- **Socket** : Account Executive, Japan <br> `location: onsite in Asia, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-japan-socket-1138193
-- **ClickUp** : Director, Demand Generation <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192
-- **Vultr** : Senior Service Delivery Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191
-- **Vultr** : Service Delivery Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190
-- **Outmarket AI** : Customer Success Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189
-- **Zip** : Support Operations Lead <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188
-- **LastPass** : Senior Frontend Engineer <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187
-- **Vultr** : Customer Service Representative <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186
-- **LiveKit** : Content Engineer, Developer Documentation <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185
-- **Datadog** : Enterprise Sales Engineer - Germany <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184
-- **LiveKit** : Staff Compliance Engineer <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183
-- **Voltus** : Senior Energy Markets Analyst, PJM <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181
-- **Raya** : Senior iOS Engineer, Foundations <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-foundations-raya-1138180
-- **Ethena** : Sales Engineer <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178
-- **Bounteous** : Senior Director, Client Service (FIT) <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177
-- **Ethena** : Senior Accountant <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175
-- **Spotify** : Senior Engineering Manager - Agentic Produc… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174
-- **Warner Music Group** : Director of Software Engineering <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173
-- **agiloft** : Partner Solution Architect, Partner Center … <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172
-- **TTEC Digital** : Head of Professional Services, NICE <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171
-- **aduna** : Developer Advocate - Network APIs <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170
-- **agiloft** : Enterprise Account Executive - Western US <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169
-- **Veeva Systems** : Sales Director - Quality <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168
-- **Netomi** : Partner Director, Federal <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-partner-director-federal-netomi-1138167
-- **zimperium** : Enterprise Account Executive - New York <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166
-- **Saviynt** : Account Executive - Chicago <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-chicago-saviynt-1138164
-- **Welo Data** : Brazilian Subject Matter Expert in Fandoms … <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-fandoms-music-pop-disney-political-memes-welo-data-1138163
-- **Welo Data** : Brazilian Subject Matter Expert in Games, P… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162
-- **Welo Data** : Brazilian Subject Matter Expert in Home & G… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-home-garden-welo-data-1138161
-- **Secure Code Warrior** : Sales Engineer, US East <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sales-engineer-us-east-secure-code-warrior-1138160
-- **Coupa** : Manager, Technical Support <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-manager-technical-support-coupa-1138159
-- **Veeva Systems** : Consultant - People Science <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158
-- **Saviynt** : Strategic Account Executive - NYC <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157
-- **Jobgether** : Client Account Executive <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-client-account-executive-jobgether-1138156
-- **Jobgether** : Director of Strategic Accounts, South/Centr… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-director-of-strategic-accounts-south-central-tola-jobgether-1138155
-- _...and 2 more_
+- **TRM Labs** : Leadership Recruiter, R&D <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347
+- **Allegis Global Solutions** : Fieldglass/Beeline/VNDLY Technology Consult… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343
+- **Travoom** : Principal Backend Architect â Rust & Dist… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338
+- **Truelogic Software** : Senior Product Designer - Travel & Hospital… <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334
+- **Truelogic Software** : Senior Full-Stack Engineer (React/Next.js) … <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333
+- **Truelogic Software** : Senior Full-stack Engineer (Python/React) -… <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332
+- **Intuitive** : Endoluminal Sales Representative <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251
+- **Travoom** : Principal AI translation architect 200 lang… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249
+- **The Nielsen Company** : Pricing & Monetization Strategist / Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247
+- **Gerresheimer** : Commercial Business Development Manager - S… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246
+- **Snowflake** : Senior Solution Engineer <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244
+- **ElevenLabs** : Commercial Counsel - Germany <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243
+- **TRM Labs** : Talent Operations Specialist <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242
+- **Paxos** : Senior Product Manager, Custody <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241
+- **Vultr** : Logistics Analyst <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240
+- **Vultr** : Senior Software Engineer, Cloud Networking <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239
+- **Truelogic Software** : Senior Data Engineer - Real Estate <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237
+- **Truelogic Software** : Senior Data Engineer - Real Estate - Brazil <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236
+- **TRM Labs** : Lead Product Manager, Financial Institutions <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235
+- **Hopper** : Senior Product Manager, Offers & Loyalty Pa… <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234
+- **TRM Labs** : Threat Intelligence Analyst, Crypto (Transn… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233
+- **GitLab** : Data Scientist, Enterprise Analytics <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232
+- **HighLevel** : Demo Specialist I <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228
+- **HighLevel** : Account Manager II <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227
+- **Intuitive** : Area Sales Representative <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226
+- **AbbVie** : Strategic Account Manager - Louisiana and M… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225
+- **EVERSANA** : Diagnostic Specialist - Appalachia <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-diagnostic-specialist-appalachia-eversana-1138224
+- **SGS** : Social Systems Lead Auditor - North UK <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223
+- **Sibylline Ltd** : Senior Marketing Manager <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-marketing-manager-sibylline-ltd-1138222
+- **Version 1** : Senior Microsoft Dynamics 365 Consultant <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-microsoft-dynamics-365-consultant-version-1-1138219
+- **NielsenIQ** : Account Manager, Financial Services Team <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218
+- **Experian** : Bilingual Spanish Customer Support Speciali… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217
+- **Sutherland** : Bilingual French Support Representative - S… <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215
+- **Vultr** : Subsidiary General Ledger Accountant <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214
+- **3Y Health** : Founding Engineer <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213
+- **3Y Health** : Senior Software Engineer <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212
+- **Sardine** : Software Engineer - Backend <br> `location: onsite in Asia, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211
+- **Vultr** : Manager, DC Commercial Diligence <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210
+- **Coder Technologies Inc.** : Senior Forward Deployed Engineer (United St… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209
+- **Snowflake** : Associate, External Resource Management <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208
+- _...and 3 more_
+
+## gap-gated on required quals  (3)
+
+- **Veremark** : Account Manager <br> `gap-gated on required quals: rust` <br> https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253
+- **Truelogic Software** : Senior Full-stack Engineer (React/Node) (Ba… <br> `gap-gated on required quals: terraform, pulumi` <br> https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238
+- **Lemon.io** : Senior Data Engineer <br> `gap-gated on required quals: databricks` <br> https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229
 
 ## comp  (3)
 
-- **Protective Life** : Sr Dynamics 365 App Developer (remote) <br> `comp: tops out at $125,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182
-- **Airalo** : Android Developer <br> `comp: tops out at $112,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176
-- **Silverback Strategies** : Paid Media Manager (Remote) <br> `comp: tops out at $90,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165
+- **NielsenIQ** : Senior Research Director, Customer Success <br> `comp: tops out at $130,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245
+- **NielsenIQ** : Director, Sales - Retail Merchandising Anal… <br> `comp: tops out at $130,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221
+- **NielsenIQ** : Client Manager, Retail Collaboration <br> `comp: tops out at $95,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220
+
+## quals  (1)
+
+- **Convertros** : Appointment Setter <br> `quals: no load-bearing stack overlap in requirements` <br> https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257
 

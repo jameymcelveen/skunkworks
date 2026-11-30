@@ -1,12 +1,108 @@
 {
   "profile": "jamey",
-  "generated": "2026-11-27T19:34:12.1945404+00:00",
+  "generated": "2026-11-30T23:31:12.8006164+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 154,
-    "New": 45,
-    "Rejected": 45
+    "Seen": 151,
+    "New": 54,
+    "Rejected": 50
   },
-  "hits": []
+  "hits": [
+    {
+      "id": "069d819e6ab5",
+      "score": 81,
+      "priority": true,
+      "company": "Christian Tech Jobs",
+      "title": "Senior Software Engineer",
+      "url": "https://www.christiantechjobs.io/christian-jobs/senior-software-engineer-hope-media-group-1905",
+      "location": "",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "rss",
+      "domain": "mission",
+      "why": [
+        "stack 35/35: angular, aws, azure, ci/cd, postgres, postgresql, rag, react",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 0d old",
+        "remote 2/10: unclear",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "check the 990: nonprofit band may be aspirational",
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    },
+    {
+      "id": "1a628edb15f9",
+      "score": 53,
+      "priority": false,
+      "company": "Veremark",
+      "title": "Data Analyst - Platform Migration",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
+      "location": "UK Only",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 5/35: aws, llm, python",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
+        "remote 10/10: remote-first language",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": []
+    },
+    {
+      "id": "eaf5a3058fcc",
+      "score": 48,
+      "priority": false,
+      "company": "EVERSANA",
+      "title": "Virtual Sales Representative - Dermatology - Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+      "location": "US Only",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 3/35: aws",
+        "domain 15/15: healthcare",
+        "level 6/15: level unclear from title",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 2d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "e926e031156f",
+      "score": 47,
+      "priority": false,
+      "company": "NielsenIQ",
+      "title": "Regional Payroll Director, Americas",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
+      "location": "US Only",
+      "comp": "$182K-$182K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 4/35: aws, rag, scala",
+        "domain 7/15: saas",
+        "level 6/15: level unclear from title",
+        "comp 10/10: $182,000-$182,000, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    }
+  ]
 }

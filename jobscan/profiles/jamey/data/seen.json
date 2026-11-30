@@ -191,7 +191,7 @@
   },
   "03173bed79d8": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Lifeforce",
     "Title": "Lifecycle Marketing Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144"
@@ -279,7 +279,7 @@
   },
   "046ef81145e7": {
     "FirstSeen": "2026-11-18T18:57:36.3987556+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Senior AI Platform Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-ai-platform-engineer-university-of-the-cumberlands-1894"
@@ -477,6 +477,12 @@
     "Title": "Junior Data Analyst",
     "Url": "https://remoteOK.com/remote-jobs/remote-junior-data-analyst-hiredbuddy-1135673"
   },
+  "069d819e6ab5": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Christian Tech Jobs",
+    "Title": "Senior Software Engineer",
+    "Url": "https://www.christiantechjobs.io/christian-jobs/senior-software-engineer-hope-media-group-1905"
+  },
   "06c9f12ca340": {
     "FirstSeen": "2026-07-23T12:10:07.0868153+00:00",
     "LastSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -535,7 +541,7 @@
   },
   "075f7fe0b91c": {
     "FirstSeen": "2026-11-25T20:01:39.5128855+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Senior Software Engineer (Smart TV Developer)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-software-engineer-smart-tv-developer-angel-studios-1904"
@@ -556,6 +562,7 @@
   },
   "0787bd060673": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "TTEC Digital",
     "Title": "Head of Professional Services, NICE",
     "Url": "https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171"
@@ -1271,6 +1278,12 @@
     "Title": "Typefully",
     "Url": "https://remoteOK.com/remote-jobs/remote-typefully-ai-supermarket-1136391"
   },
+  "10cbe5a91182": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Vultr",
+    "Title": "Senior Software Engineer, Cloud Networking",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239"
+  },
   "10d23d3216d7": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -1592,9 +1605,16 @@
   },
   "145dde98751c": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Netomi",
     "Title": "Partner Director, Federal",
     "Url": "https://remoteOK.com/remote-jobs/remote-partner-director-federal-netomi-1138167"
+  },
+  "1468921581e1": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "HighLevel",
+    "Title": "Account Manager II",
+    "Url": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227"
   },
   "1485d4090bdb": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
@@ -1888,7 +1908,7 @@
   },
   "183434697ef2": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Mitre Media",
     "Title": "Tech Lead Full-Stack Rails Engineer",
     "Url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
@@ -2066,6 +2086,12 @@
     "Title": "Director, Operations",
     "Url": "https://www.christiantechjobs.io/christian-jobs/director-operations-the-chosen-1818"
   },
+  "1a628edb15f9": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Veremark",
+    "Title": "Data Analyst - Platform Migration",
+    "Url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339"
+  },
   "1a686813a991": {
     "FirstSeen": "2026-08-14T11:13:41.001179+00:00",
     "LastSeen": "2026-09-11T14:32:39.9745342+00:00",
@@ -2078,6 +2104,12 @@
     "Company": "Abnormal",
     "Title": "Director, Enterprise Sales",
     "Url": "https://remoteOK.com/remote-jobs/remote-director-enterprise-sales-abnormal-1137841"
+  },
+  "1abe1bf4605b": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Paxos",
+    "Title": "Senior Product Manager, Custody",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241"
   },
   "1abf5d7947c4": {
     "FirstSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -2396,6 +2428,12 @@
     "Title": "Graphic Designer \u0026 Video Editor",
     "Url": "https://remoteOK.com/remote-jobs/remote-graphic-designer-video-editor-bluetuskr-1137507"
   },
+  "1e3795c85ca8": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "3Y Health",
+    "Title": "Founding Engineer",
+    "Url": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213"
+  },
   "1e3dae7e1447": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -2535,13 +2573,14 @@
   },
   "202035f0ca19": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "agiloft",
     "Title": "Partner Solution Architect, Partner Center of Excellence",
     "Url": "https://remoteOK.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172"
   },
   "204ffee998fc": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Credit Wellness, LLC",
     "Title": "Inside Sales Contractor",
     "Url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
@@ -2630,13 +2669,14 @@
   },
   "2197c6fa1a0f": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Secure Code Warrior",
     "Title": "Sales Engineer, US East",
     "Url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-us-east-secure-code-warrior-1138160"
   },
   "219a0b005d15": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "American Bible Society",
     "Title": "Staff Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-staff-engineer-american-bible-society-1700"
@@ -2688,6 +2728,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Director of Social \u0026 Digital Media Strategy",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-director-of-social-digital-media-strategy-christianity-today-921"
+  },
+  "22b2c6ba4ae9": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "NielsenIQ",
+    "Title": "Client Manager, Retail Collaboration",
+    "Url": "https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220"
   },
   "22d60973056a": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
@@ -2884,6 +2930,7 @@
   },
   "24dd89368334": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Zip",
     "Title": "Support Operations Lead",
     "Url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188"
@@ -2917,7 +2964,7 @@
   },
   "25402a660d64": {
     "FirstSeen": "2026-11-02T20:27:59.2713091+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "System Administrator",
     "Url": "https://www.christiantechjobs.io/christian-jobs/system-administrator-seed-company-1866"
@@ -3006,7 +3053,7 @@
   },
   "262541516e5f": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Insider One",
     "Title": "Director of Sales, North America",
     "Url": "https://remoteOK.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143"
@@ -3363,7 +3410,7 @@
   },
   "2ae0c0d0dd3d": {
     "FirstSeen": "2026-11-20T18:42:14.2563422+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Communications Designer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/communications-designer-eastview-church-1897"
@@ -3398,7 +3445,7 @@
   },
   "2b90e31c6429": {
     "FirstSeen": "2026-11-19T19:05:50.4805543+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Human-AI Collaboration Designer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-human-ai-collaboration-designer-habitat-for-humanity-international-1896"
@@ -3429,6 +3476,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Chief Technology Officer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-chief-technology-officer-mercy-ships-1748"
+  },
+  "2bfb0707a56f": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Sibylline Ltd",
+    "Title": "Senior Marketing Manager",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-manager-sibylline-ltd-1138222"
   },
   "2c10ef045016": {
     "FirstSeen": "2026-08-06T12:25:11.2278259+00:00",
@@ -3493,8 +3546,15 @@
     "Title": "Customer Success Manager, Nurture",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-customer-success-manager-nurture-pushpay-1645"
   },
+  "2cd401e47ee7": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Vultr",
+    "Title": "Manager, DC Commercial Diligence",
+    "Url": "https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210"
+  },
   "2cd410877b15": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "zimperium",
     "Title": "Enterprise Account Executive - New York",
     "Url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166"
@@ -3708,7 +3768,7 @@
   },
   "2f099a0d87fd": {
     "FirstSeen": "2026-10-19T17:04:22.883477+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "PPC \u0026 SEO Specialist",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-ppc-seo-specialist-grove9-1848"
@@ -3867,7 +3927,7 @@
   },
   "31e5c6f7b3c9": {
     "FirstSeen": "2026-11-20T18:42:14.2563422+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Oracle Cloud Applications Developer-Fusion",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-oracle-cloud-applications-developer-fusion-lifeway-1901"
@@ -3895,7 +3955,7 @@
   },
   "321d443e2b6e": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Welo Data",
     "Title": "English to Belarusian Review Lead for UI, Marketing \u0026 Product Content",
     "Url": "https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140"
@@ -4077,7 +4137,7 @@
   },
   "34727bb569eb": {
     "FirstSeen": "2026-11-06T17:37:35.9695051+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Quality Engineer- Mobile, Audience Experience",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-quality-engineer-mobile-audience-experience-bibleproject-1882"
@@ -4203,6 +4263,7 @@
   },
   "3647749e7085": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "LiveKit",
     "Title": "Content Engineer, Developer Documentation",
     "Url": "https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185"
@@ -4378,6 +4439,12 @@
     "Company": "Tiger Calcium Services Inc.",
     "Title": "Sandblaster",
     "Url": "https://remoteOK.com/remote-jobs/remote-sandblaster-tiger-calcium-services-inc-1136800"
+  },
+  "397147aee28d": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Intuitive",
+    "Title": "Area Sales Representative",
+    "Url": "https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226"
   },
   "3974cefdbe65": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
@@ -5225,7 +5292,7 @@
   },
   "44c3088671c9": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Ligonier Ministries",
     "Title": "Sr. Integrations Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-integrations-engineer-ligonier-ministries-1668"
@@ -5506,6 +5573,7 @@
   },
   "48083c86c135": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Saviynt",
     "Title": "Account Executive - Chicago",
     "Url": "https://remoteOK.com/remote-jobs/remote-account-executive-chicago-saviynt-1138164"
@@ -5669,7 +5737,7 @@
   },
   "4b181c0f1a0c": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Keyloop",
     "Title": "Regional Sales Manager (Automotive Software Sales)",
     "Url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142"
@@ -5683,7 +5751,7 @@
   },
   "4b40288ab8d2": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Luxury Presence",
     "Title": "Creative Director",
     "Url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146"
@@ -5785,6 +5853,12 @@
     "Title": "Contract Graphic Designer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-contract-graphic-designer-hey-church-595"
   },
+  "4c5f5bae1ad8": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Data Engineer - Real Estate",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237"
+  },
   "4c6b66c828b4": {
     "FirstSeen": "2026-08-10T11:29:49.2087195+00:00",
     "LastSeen": "2026-08-14T11:13:41.001179+00:00",
@@ -5798,6 +5872,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "AI \u0026 Media Support - Volunteer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-ai-media-support-volunteer-open-thine-eyes-ministry-901"
+  },
+  "4c7323c99ae4": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "NielsenIQ",
+    "Title": "Director, Sales - Retail Merchandising Analytics",
+    "Url": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221"
   },
   "4c94748f5fa0": {
     "FirstSeen": "2026-08-20T10:56:50.0204322+00:00",
@@ -6022,6 +6102,7 @@
   },
   "4f733d11469c": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Silverback Strategies",
     "Title": "Paid Media Manager (Remote)",
     "Url": "https://remoteOK.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165"
@@ -6200,6 +6281,12 @@
     "Title": "Customer Success LATAM",
     "Url": "https://remoteOK.com/remote-jobs/remote-customer-success-latam-gitlab-1137866"
   },
+  "510e4a1c8c01": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "AbbVie",
+    "Title": "Strategic Account Manager - Louisiana and Mississippi",
+    "Url": "https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225"
+  },
   "514e6b6523b2": {
     "FirstSeen": "2026-09-03T14:40:40.5661407+00:00",
     "LastSeen": "2026-09-09T14:43:14.6722595+00:00",
@@ -6360,6 +6447,12 @@
     "Title": "Automation Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-automation-engineer-renewed-vision-1311"
   },
+  "530fd77ffe42": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Travoom",
+    "Title": "Principal AI translation architect 200 languages Rust",
+    "Url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249"
+  },
   "5325171e5c4e": {
     "FirstSeen": "2026-07-22T12:11:51.173422+00:00",
     "Company": "TechHuman",
@@ -6368,7 +6461,7 @@
   },
   "533176fd6dcf": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Coalition Technologies ",
     "Title": "Freelance Copywriter",
     "Url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
@@ -6647,6 +6740,7 @@
   },
   "570f941f969a": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Vultr",
     "Title": "Service Delivery Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190"
@@ -7113,6 +7207,7 @@
   },
   "5d7d2c687e71": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Veeva Systems",
     "Title": "Product Marketing Manager - Ostro",
     "Url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153"
@@ -7174,7 +7269,7 @@
   },
   "5e9a46c898c2": {
     "FirstSeen": "2026-11-12T18:29:47.2778853+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Lemon.io",
     "Title": "Senior React Full-stack Developer",
     "Url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136"
@@ -7195,7 +7290,7 @@
   },
   "5f0062b70962": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Forum of Christian Leaders",
     "Title": "Director of Technology and Online Learning",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-director-of-technology-and-online-learning-forum-of-christian-leaders-1712"
@@ -7272,6 +7367,7 @@
   },
   "600811bd1c7e": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Datadog",
     "Title": "Enterprise Sales Engineer - Germany",
     "Url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184"
@@ -7423,6 +7519,7 @@
   },
   "62081f3d7085": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "agiloft",
     "Title": "Enterprise Account Executive - Western US",
     "Url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169"
@@ -7477,7 +7574,7 @@
   },
   "62c6a7181879": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Unio Digital",
     "Title": "Tier III Service Desk Engineer",
     "Url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
@@ -7574,6 +7671,7 @@
   },
   "6426e1cee61d": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Protective Life",
     "Title": "Sr Dynamics 365 App Developer (remote)",
     "Url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182"
@@ -7662,6 +7760,12 @@
     "Title": "Digital Content Producer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-digital-content-producer-ewtn-649"
   },
+  "6506d9b79bc7": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Sardine",
+    "Title": "Software Engineer - Backend",
+    "Url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211"
+  },
   "65110a8b138f": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -7688,6 +7792,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Director, Software Engineering",
     "Url": "https://www.christiantechjobs.io/christian-jobs/director-software-engineering-hope-media-group-938"
+  },
+  "659b50ea0896": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Full-stack Engineer (Python/React) - Advertising",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332"
   },
   "65c052aa6d32": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -7773,7 +7883,7 @@
   },
   "66e6de656104": {
     "FirstSeen": "2026-10-15T15:11:41.3746292+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Contract Consultant, All Fields (Flexible Hours)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-contract-consultant-all-fields-flexible-hours-precision-federal-1846"
@@ -7904,6 +8014,12 @@
     "Title": "Cybersecurity Network Engineer III",
     "Url": "https://www.christiantechjobs.io/christian-jobs/cybersecurity-network-engineer-iii-billy-graham-evangelistic-association-1030"
   },
+  "68903781efd8": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Oscilar",
+    "Title": "VP of Brand and Communications",
+    "Url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205"
+  },
   "68d16d4d2df4": {
     "FirstSeen": "2026-08-03T13:24:32.2275804+00:00",
     "LastSeen": "2026-10-09T17:07:09.746701+00:00",
@@ -8013,6 +8129,7 @@
   },
   "6ad13f2e0716": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Vultr",
     "Title": "Senior Service Delivery Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191"
@@ -8059,6 +8176,12 @@
     "Title": "Senior DevOps Engineer",
     "Url": "https://remotive.com/remote-jobs/devops/senior-devops-engineer-2091067"
   },
+  "6b1e88a8a30c": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333"
+  },
   "6b3fa6bcb442": {
     "FirstSeen": "2026-08-07T11:21:07.774042+00:00",
     "LastSeen": "2026-08-11T11:13:20.1722002+00:00",
@@ -8075,7 +8198,7 @@
   },
   "6b838c2b6e38": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Come Near",
     "Title": "AI Research Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/ai-research-engineer-come-near-1728"
@@ -8163,7 +8286,7 @@
   },
   "6cdf9fbdc407": {
     "FirstSeen": "2026-10-05T19:21:42.97597+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Communication and Marketing Coordinator Missionary",
     "Url": "https://www.christiantechjobs.io/christian-jobs/communication-and-marketing-coordinator-missionary-genesis-diez-1833"
@@ -8302,6 +8425,7 @@
   },
   "6e0cfe506f55": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Airalo",
     "Title": "Android Developer",
     "Url": "https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176"
@@ -8451,6 +8575,7 @@
   },
   "70eb1e47f2d5": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Socket",
     "Title": "Account Executive, Japan",
     "Url": "https://remoteOK.com/remote-jobs/remote-account-executive-japan-socket-1138193"
@@ -8606,7 +8731,7 @@
   },
   "72bc5c1910b6": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Lyra Health",
     "Title": "Commercial Manager - Europe",
     "Url": "https://remoteOK.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149"
@@ -8998,7 +9123,7 @@
   },
   "785f1c34acc1": {
     "FirstSeen": "2026-10-13T17:42:23.465687+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Accounting Specialist \u2013 Accounts Payable",
     "Url": "https://www.christiantechjobs.io/christian-jobs/accounting-specialist-accounts-payable-family-first-1841"
@@ -9044,6 +9169,12 @@
     "Company": "The McBride Group",
     "Title": "Maintenance Technician",
     "Url": "https://remoteOK.com/remote-jobs/remote-maintenance-technician-the-mcbride-group-1136269"
+  },
+  "78bac23048dc": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "The Nielsen Company",
+    "Title": "Pricing \u0026 Monetization Strategist / Manager",
+    "Url": "https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247"
   },
   "78cb5253ffa4": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -9181,6 +9312,12 @@
     "Title": "UI/UX Designer (Contract/Intern Position)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-ui-ux-designer-contract-intern-position-ascend-1292"
   },
+  "7a5e2c2bbac1": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Vultr",
+    "Title": "Logistics Analyst",
+    "Url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240"
+  },
   "7a64537d5e05": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -9222,6 +9359,12 @@
     "Title": "Sr. DevOps Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-devops-engineer-compassion-international-1751"
   },
+  "7ae3d1571484": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "SGS",
+    "Title": "Social Systems Lead Auditor - North UK",
+    "Url": "https://remoteOK.com/remote-jobs/remote-social-systems-lead-auditor-north-uk-sgs-1138223"
+  },
   "7af1bcd26fe4": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -9248,6 +9391,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Distribution Logistics Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/distribution-logistics-manager-tyndale-house-publishers-1481"
+  },
+  "7b3b94140144": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "EVERSANA",
+    "Title": "Diagnostic Specialist - Appalachia",
+    "Url": "https://remoteOK.com/remote-jobs/remote-diagnostic-specialist-appalachia-eversana-1138224"
   },
   "7b4c0ea6cfb2": {
     "FirstSeen": "2026-08-12T11:21:28.4716408+00:00",
@@ -9403,7 +9552,7 @@
   },
   "7d7b3ba893c0": {
     "FirstSeen": "2026-11-04T18:09:34.246874+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Sr. Product Designer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-product-designer-tithe-ly-1874"
@@ -9428,6 +9577,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Project Manager-Technology",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-project-manager-technology-ascension-1567"
+  },
+  "7dc6a95ef3f7": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "GitLab",
+    "Title": "Data Scientist, Enterprise Analytics",
+    "Url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232"
   },
   "7dd559831b39": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -9521,7 +9676,7 @@
   },
   "7e6d6261da33": {
     "FirstSeen": "2026-11-13T17:57:12.1548672+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Senior AWS Platform Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-aws-platform-engineer-compassion-international-1890"
@@ -9556,6 +9711,7 @@
   },
   "7f37bac6aea3": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Saviynt",
     "Title": "Strategic Account Executive - NYC",
     "Url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157"
@@ -9698,10 +9854,16 @@
   },
   "819a996a9f10": {
     "FirstSeen": "2026-11-20T18:42:14.2563422+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Chief of Staff (Fractional)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-chief-of-staff-fractional-faithonline-1900"
+  },
+  "81a4fde287c2": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "3Y Health",
+    "Title": "Senior Software Engineer",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212"
   },
   "81ebac75e855": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -9940,7 +10102,7 @@
   },
   "862eef4258fb": {
     "FirstSeen": "2026-11-23T22:09:04.6619424+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "AI Enablement \u0026 Implementation Specialist",
     "Url": "https://www.christiantechjobs.io/christian-jobs/ai-enablement-implementation-specialist-hope-international-1902"
@@ -9994,7 +10156,7 @@
   },
   "86d7b461fdf4": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Virtuous",
     "Title": "Senior Software Engineer (Full Stack)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-software-engineer-full-stack-virtuous-1708"
@@ -10053,6 +10215,12 @@
     "Company": "Kyra",
     "Title": "Paid Media Manager US ",
     "Url": "https://remoteOK.com/remote-jobs/remote-paid-media-manager-us-kyra-1137675"
+  },
+  "87d6001c0458": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Sutherland",
+    "Title": "Bilingual French Support Representative - Streaming Services",
+    "Url": "https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215"
   },
   "87d633b028b0": {
     "FirstSeen": "2026-10-02T16:19:48.4677604+00:00",
@@ -10185,6 +10353,12 @@
     "Title": "Staff Software Engineer, Product (Belo Horizonte)",
     "Url": "https://remotive.com/remote-jobs/software-development/staff-software-engineer-product-belo-horizonte-2091056"
   },
+  "89df770fa84a": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Allegis Global Solutions",
+    "Title": "Fieldglass/Beeline/VNDLY Technology Consultant",
+    "Url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343"
+  },
   "89e8d30dd057": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -10215,7 +10389,7 @@
   },
   "8a8e15ca72c0": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Bounteous",
     "Title": "SEO - Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148"
@@ -10687,6 +10861,12 @@
     "Title": "Partner Sales Manager (Hindi Speaking) - Singapore",
     "Url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-hindi-speaking-singapore-dropbox-1138087"
   },
+  "913ef0cd0d53": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Data Engineer - Real Estate - Brazil",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236"
+  },
   "914f133328f2": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -10998,6 +11178,7 @@
   },
   "95b50a44c793": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "LiveKit",
     "Title": "Staff Compliance Engineer",
     "Url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183"
@@ -11058,6 +11239,7 @@
   },
   "9673043e5867": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Creative Force ",
     "Title": "Produktspezialist:in (German-speaking)",
     "Url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212"
@@ -11201,6 +11383,7 @@
   },
   "98e7da91c821": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "aduna",
     "Title": "Developer Advocate - Network APIs",
     "Url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170"
@@ -11228,7 +11411,7 @@
   },
   "99497593afe1": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "agiloft",
     "Title": "Manager, Account Managment",
     "Url": "https://remoteOK.com/remote-jobs/remote-manager-account-managment-agiloft-1138147"
@@ -11428,6 +11611,7 @@
   },
   "9c16513cc4ae": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Rubrik Job Board",
     "Title": "MSP Account Executive - DACH",
     "Url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195"
@@ -11517,6 +11701,7 @@
   },
   "9d78a3b6875a": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Snowflake",
     "Title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
     "Url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198"
@@ -11589,6 +11774,12 @@
     "Title": "Customer Experience Representative",
     "Url": "https://remoteOK.com/remote-jobs/remote-customer-experience-representative-prop-firm-match-global-fzco-1137390"
   },
+  "9e56439b9059": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Vultr",
+    "Title": "Subsidiary General Ledger Accountant",
+    "Url": "https://remoteOK.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214"
+  },
   "9e6d1a21d779": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -11618,7 +11809,7 @@
   },
   "9e966551e907": {
     "FirstSeen": "2026-11-25T20:01:39.5128855+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Graphic Designer (eKidz Creative)",
     "Url": "https://www.christiantechjobs.io/christian-jobs/graphic-designer-ekidz-creative-elevation-church-1903"
@@ -11759,6 +11950,7 @@
   },
   "a02584935eef": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Veeva Systems",
     "Title": "Consultant - People Science",
     "Url": "https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158"
@@ -11779,7 +11971,7 @@
   },
   "a044de61e23f": {
     "FirstSeen": "2026-10-05T19:21:42.97597+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Sr. Product Manager- Financial Stewardship",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-product-manager-financial-stewardship-tithe-ly-1832"
@@ -11814,7 +12006,7 @@
   },
   "a0ff7a81491b": {
     "FirstSeen": "2026-11-10T18:03:39.192693+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Creative \u0026 Content Lead",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-creative-content-lead-gather25-1885"
@@ -11849,6 +12041,7 @@
   },
   "a172788c656a": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Veeva Systems",
     "Title": "Sales Director - Quality",
     "Url": "https://remoteOK.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168"
@@ -11957,7 +12150,7 @@
   },
   "a351e4f2bf3d": {
     "FirstSeen": "2026-11-16T20:37:29.2474838+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Global Digital Marketing Director",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-global-digital-marketing-director-world-relief-1891"
@@ -11968,6 +12161,12 @@
     "Company": "Miaplaza",
     "Title": "Academic Dean for MiaPrep Online Academy of Ohio",
     "Url": "https://remoteOK.com/remote-jobs/remote-academic-dean-for-miaprep-online-academy-of-ohio-miaplaza-1137479"
+  },
+  "a365f135a2a7": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Convertros",
+    "Title": "Appointment Setter",
+    "Url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257"
   },
   "a36a7b1fec7c": {
     "FirstSeen": "2026-09-04T14:28:16.1232343+00:00",
@@ -12147,6 +12346,7 @@
   },
   "a64547d1d95f": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Ethena",
     "Title": "Sales Engineer",
     "Url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178"
@@ -12316,6 +12516,12 @@
     "Title": "Sr. UX Architect",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-ux-architect-compassion-1342"
   },
+  "a9c2811f3b83": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Coder Technologies Inc.",
+    "Title": "Senior Account Executive (US West)",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207"
+  },
   "a9ccbd2988c6": {
     "FirstSeen": "2026-09-14T16:26:51.206+00:00",
     "LastSeen": "2026-11-19T19:05:50.4805543+00:00",
@@ -12425,6 +12631,12 @@
     "Title": "Head of Channel Sales \u0026 Alliances",
     "Url": "https://remoteOK.com/remote-jobs/remote-head-of-channel-sales-alliances-salesloft-1137816"
   },
+  "ab6ef99c5138": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Travoom",
+    "Title": "Principal Backend Architect \u00E2\u0080\u0093 Rust \u0026 Distributed Systems",
+    "Url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338"
+  },
   "ab776a9f5dea": {
     "FirstSeen": "2026-08-18T10:55:47.5876675+00:00",
     "Company": "Market of Choice",
@@ -12450,6 +12662,12 @@
     "Company": "RVS Hospitality Group LLC",
     "Title": "Hotel Executive Assistant Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-hotel-executive-assistant-manager-rvs-hospitality-group-llc-1135224"
+  },
+  "abf7eb525a2c": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Intuitive",
+    "Title": "Endoluminal Sales Representative",
+    "Url": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251"
   },
   "abffd6d839b1": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -12543,6 +12761,7 @@
   },
   "adcf0097a5e7": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Ethena",
     "Title": "Senior Accountant",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175"
@@ -12768,7 +12987,7 @@
   },
   "b1b63596a2b5": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "IAPWE",
     "Title": "Freelance Writer",
     "Url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979"
@@ -13020,6 +13239,12 @@
     "Title": "Graduate Transport Planner",
     "Url": "https://remoteOK.com/remote-jobs/remote-graduate-transport-planner-curtins-1137542"
   },
+  "b583d026db75": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Experian",
+    "Title": "Bilingual Spanish Customer Support Specialist",
+    "Url": "https://remoteOK.com/remote-jobs/remote-bilingual-spanish-customer-support-specialist-experian-1138217"
+  },
   "b58efb5a2c9c": {
     "FirstSeen": "2026-08-03T13:24:32.2275804+00:00",
     "Company": "Marmend",
@@ -13097,7 +13322,7 @@
   },
   "b66ada772741": {
     "FirstSeen": "2026-11-16T20:37:29.2474838+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Metics Media",
     "Title": "Content Creator - YouTube",
     "Url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173"
@@ -13201,7 +13426,7 @@
   },
   "b7e034ec70ea": {
     "FirstSeen": "2026-11-18T18:57:36.3987556+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Senior AI Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-ai-engineer-harpercollins-christian-publishing-1895"
@@ -13370,6 +13595,12 @@
     "Title": "JANITOR",
     "Url": "https://remoteOK.com/remote-jobs/remote-janitor-buffalo-wild-wings-fralich-inc-1137266"
   },
+  "b9fc34982a12": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Loopio Inc.",
+    "Title": "Senior Software Developer",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
+  },
   "ba1fc6dcc79e": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -13511,6 +13742,7 @@
   },
   "bbc4665dec26": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Bounteous",
     "Title": "Senior Director, Client Service (FIT)",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177"
@@ -13585,7 +13817,7 @@
   },
   "bc61c359930c": {
     "FirstSeen": "2026-11-09T20:55:51.4936737+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "VXI Global Solutions",
     "Title": "US Remote Patient Care Advocate (Customer Service)",
     "Url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
@@ -13667,6 +13899,12 @@
     "Title": "Content Strategist",
     "Url": "https://www.christiantechjobs.io/christian-jobs/content-strategist-everylife-745"
   },
+  "bd590a4a8758": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Snowflake",
+    "Title": "Senior Solution Engineer",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244"
+  },
   "bd72102b6a3b": {
     "FirstSeen": "2026-11-24T20:45:05.6254059+00:00",
     "LastSeen": "2026-11-26T19:44:50.8470606+00:00",
@@ -13737,6 +13975,7 @@
   },
   "be7783bd8828": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Voltus",
     "Title": "Senior Energy Markets Analyst, PJM",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181"
@@ -14189,6 +14428,7 @@
   },
   "c358cda45d0f": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Vultr",
     "Title": "Customer Service Representative",
     "Url": "https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186"
@@ -14336,6 +14576,12 @@
     "Title": "Software Engineering Manager, Audience Experience",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-software-engineering-manager-audience-experience-bibleproject-960"
   },
+  "c606c7362c52": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Snowflake",
+    "Title": "Associate, External Resource Management",
+    "Url": "https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208"
+  },
   "c60d884f21a2": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -14421,7 +14667,7 @@
   },
   "c73038c728bd": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Coalition Technologies ",
     "Title": "Remote Office Assistant",
     "Url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
@@ -14461,6 +14707,7 @@
   },
   "c800f1ab5dc2": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "ClickUp",
     "Title": "Director, Demand Generation",
     "Url": "https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192"
@@ -14481,6 +14728,7 @@
   },
   "c87faa632d91": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Spotify",
     "Title": "Senior Engineering Manager - Agentic Products",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174"
@@ -14512,6 +14760,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Software Development Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-software-development-manager-subsplash-740"
+  },
+  "c8f786c17b26": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Hopper",
+    "Title": "Senior Product Manager, Offers \u0026 Loyalty Partnerships",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234"
   },
   "c91609ee8877": {
     "FirstSeen": "2026-08-20T10:56:50.0204322+00:00",
@@ -14613,7 +14867,7 @@
   },
   "caefb9a83936": {
     "FirstSeen": "2026-11-10T18:03:39.192693+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Assistant Graphic Designer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-assistant-graphic-designer-ascension-press-1886"
@@ -14634,6 +14888,7 @@
   },
   "cb40afa786b6": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Outmarket AI",
     "Title": "Customer Success Manager",
     "Url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189"
@@ -14668,7 +14923,7 @@
   },
   "cbc4022b2cb5": {
     "FirstSeen": "2026-11-06T17:37:35.9695051+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Mgr, Engineering - Identity Governance and Administration",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-mgr-engineering-identity-governance-and-administration-thrivent-1881"
@@ -14743,6 +14998,7 @@
   },
   "ccc95bb81a92": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Snowflake",
     "Title": "District Manager, Majors Financial Services",
     "Url": "https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196"
@@ -14838,7 +15094,7 @@
   },
   "ceff52235f19": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "IDMWORKS",
     "Title": "Account Executive",
     "Url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145"
@@ -14919,6 +15175,12 @@
     "Company": "Control Shift Video",
     "Title": "Freelance Designer",
     "Url": "https://remoteOK.com/remote-jobs/remote-freelance-designer-control-shift-video-1136213"
+  },
+  "d0e5566cfba3": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Gerresheimer",
+    "Title": "Commercial Business Development Manager - Syringes",
+    "Url": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246"
   },
   "d0f44a32e72b": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -15134,7 +15396,7 @@
   },
   "d47af1b6e8c5": {
     "FirstSeen": "2026-11-20T18:42:14.2563422+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "TELUS Digital",
     "Title": "Content Reviewer - United States",
     "Url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177"
@@ -15217,7 +15479,7 @@
   },
   "d59c6059c0b5": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Take Command Health",
     "Title": "Staff Software Engineer, Payments \u0026 Ledger",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-staff-software-engineer-payments-ledger-take-command-health-1737"
@@ -15314,7 +15576,7 @@
   },
   "d7419e14d2a2": {
     "FirstSeen": "2026-11-13T17:57:12.1548672+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Lead Data Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-lead-data-engineer-ligonier-ministries-1889"
@@ -15355,7 +15617,7 @@
   },
   "d7d64ce6cd76": {
     "FirstSeen": "2026-11-25T20:01:39.5128855+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Steward Web Development",
     "Title": "WordPress Theme \u0026 Plugin Developer",
     "Url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
@@ -15496,6 +15758,12 @@
     "Title": "Julius AI",
     "Url": "https://remoteOK.com/remote-jobs/remote-julius-ai-hot9ja-1136041"
   },
+  "da58100cc8c2": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "NielsenIQ",
+    "Title": "Account Manager, Financial Services Team",
+    "Url": "https://remoteOK.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218"
+  },
   "da6eb28b327e": {
     "FirstSeen": "2026-08-03T13:24:32.2275804+00:00",
     "LastSeen": "2026-08-04T12:25:16.532528+00:00",
@@ -15582,7 +15850,7 @@
   },
   "db5fd4f4b688": {
     "FirstSeen": "2026-11-26T19:44:50.8470606+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Loadsmart",
     "Title": "Enterprise Sales Executive",
     "Url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141"
@@ -15600,6 +15868,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "ERP Developer-Oracle Fusion",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-erp-developer-oracle-fusion-lifeway-1635"
+  },
+  "dbab803eda7d": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "TRM Labs",
+    "Title": "Talent Operations Specialist",
+    "Url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242"
   },
   "dbcccbf76879": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
@@ -15661,6 +15935,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Staff Cloud Infrastructure Engineer",
     "Url": "https://www.christiantechjobs.io/christian-jobs/staff-cloud-infrastructure-engineer-youversion-1159"
+  },
+  "dc982cd335f0": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Lemon.io",
+    "Title": "Senior Data Engineer",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
   },
   "dcbb43cd35f3": {
     "FirstSeen": "2026-11-09T20:55:51.4936737+00:00",
@@ -15758,6 +16038,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Digital Strategist",
     "Url": "https://www.christiantechjobs.io/christian-jobs/digital-strategist-securegive-707"
+  },
+  "ddeb45f503d6": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "TRM Labs",
+    "Title": "Leadership Recruiter, R\u0026D",
+    "Url": "https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347"
   },
   "ddeed73c5df2": {
     "FirstSeen": "2026-08-12T11:21:28.4716408+00:00",
@@ -15929,6 +16215,12 @@
     "Title": "Accounting Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-accounting-manager-tithe-ly-1541"
   },
+  "df7ea59ca27f": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Version 1",
+    "Title": "Senior Microsoft Dynamics 365 Consultant",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-microsoft-dynamics-365-consultant-version-1-1138219"
+  },
   "df8a2da1da92": {
     "FirstSeen": "2026-09-09T14:43:14.6722595+00:00",
     "Company": "Ocean Hotels Group BARBADOS",
@@ -15941,6 +16233,12 @@
     "Company": "Bitwarden",
     "Title": "Senior Database Engineer",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-database-engineer-bitwarden-1137957"
+  },
+  "dfc7d7619ddb": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Veremark",
+    "Title": "Account Manager",
+    "Url": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253"
   },
   "dfd49a5cc3fc": {
     "FirstSeen": "2026-10-13T17:42:23.465687+00:00",
@@ -16007,13 +16305,14 @@
   },
   "e0e109417254": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "LastPass",
     "Title": "Senior Frontend Engineer",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187"
   },
   "e0f2ed06f681": {
     "FirstSeen": "2026-10-05T19:21:42.97597+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Sr. Growth Product Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-growth-product-manager-tithe-ly-1831"
@@ -16038,6 +16337,12 @@
     "Company": "Lemon.io",
     "Title": "Communications Manager",
     "Url": "https://remotive.com/remote-jobs/communications/communications-manager-2090985"
+  },
+  "e13bbe7dec18": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "NielsenIQ",
+    "Title": "Senior Research Director, Customer Success",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245"
   },
   "e1a6db8ac0bf": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
@@ -16436,7 +16741,7 @@
   },
   "e6d3ee90aabe": {
     "FirstSeen": "2026-11-12T18:29:47.2778853+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Sr. Director, Global Events",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sr-director-global-events-the-chosen-1888"
@@ -16485,7 +16790,7 @@
   },
   "e79ac229216b": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Ascension",
     "Title": "Senior Salesforce Engineering Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-salesforce-engineering-manager-ascension-1721"
@@ -16592,6 +16897,12 @@
     "Title": "Manager, Network Contracting (Southeast Region)",
     "Url": "https://remoteOK.com/remote-jobs/remote-manager-network-contracting-southeast-region-oscar-health-1137925"
   },
+  "e926e031156f": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "NielsenIQ",
+    "Title": "Regional Payroll Director, Americas",
+    "Url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342"
+  },
   "e937aa866729": {
     "FirstSeen": "2026-08-06T12:25:11.2278259+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -16680,6 +16991,12 @@
     "Title": "Labourer Plant Operators",
     "Url": "https://remoteOK.com/remote-jobs/remote-labourer-plant-operators-power-fm-bega-bay-1136835"
   },
+  "ea58775a7409": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Coder Technologies Inc.",
+    "Title": "Senior Forward Deployed Engineer (United States)",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209"
+  },
   "ea5ac3e81230": {
     "FirstSeen": "2026-08-21T10:57:11.8800872+00:00",
     "LastSeen": "2026-09-18T14:35:29.3794392+00:00",
@@ -16728,6 +17045,12 @@
     "Title": "Sr. Forward Deployed Data Engineer",
     "Url": "https://remoteOK.com/remote-jobs/remote-sr-forward-deployed-data-engineer-natera-1137970"
   },
+  "eaf5a3058fcc": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "EVERSANA",
+    "Title": "Virtual Sales Representative - Dermatology - Remote",
+    "Url": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248"
+  },
   "eb02841b2241": {
     "FirstSeen": "2026-10-16T14:58:09.5729984+00:00",
     "LastSeen": "2026-11-03T17:58:17.5131377+00:00",
@@ -16751,7 +17074,7 @@
   },
   "eb0c586ed431": {
     "FirstSeen": "2026-10-15T15:11:41.3746292+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Christian Tech Jobs",
     "Title": "Fractional Head of Growth \u0026 Revenue",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-fractional-head-of-growth-revenue-faithonline-1844"
@@ -16827,7 +17150,7 @@
   },
   "ebf62fb0c536": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Hallow",
     "Title": "AI Transformation Lead",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-ai-transformation-lead-hallow-1725"
@@ -16893,6 +17216,12 @@
     "Company": "Elockers.Com Pty Ltd",
     "Title": "YHA QUEENSLAND",
     "Url": "https://remoteOK.com/remote-jobs/remote-yha-queensland-elockers-com-pty-ltd-1136265"
+  },
+  "ed9b726ebeac": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "ElevenLabs",
+    "Title": "Commercial Counsel - Germany",
+    "Url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243"
   },
   "edb0020b14c5": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
@@ -17148,6 +17477,12 @@
     "Title": "Healthcare Virtual Assistant Registered Nurse",
     "Url": "https://remoteOK.com/remote-jobs/remote-healthcare-virtual-assistant-registered-nurse-snapscale-1135684"
   },
+  "f204712d9fd8": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "TRM Labs",
+    "Title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+    "Url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233"
+  },
   "f24274b63305": {
     "FirstSeen": "2026-08-05T12:22:55.9517019+00:00",
     "Company": "Best in Britain",
@@ -17216,6 +17551,12 @@
     "Title": "Sales Development Rep",
     "Url": "https://www.christiantechjobs.io/christian-jobs/remote-sales-development-rep-hallow-730"
   },
+  "f2d6727d50cf": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "HighLevel",
+    "Title": "Demo Specialist I",
+    "Url": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228"
+  },
   "f2dfd153331c": {
     "FirstSeen": "2026-07-24T14:32:48.748856+00:00",
     "LastSeen": "2026-08-07T11:21:07.774042+00:00",
@@ -17229,6 +17570,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Producer II",
     "Url": "https://www.christiantechjobs.io/christian-jobs/producer-ii-intervarsity-christian-fellowship-1650"
+  },
+  "f2e5008fbf37": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "TRM Labs",
+    "Title": "Lead Product Manager, Financial Institutions",
+    "Url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235"
   },
   "f2fd1fbd25a3": {
     "FirstSeen": "2026-08-03T13:24:32.2275804+00:00",
@@ -17273,7 +17620,7 @@
   },
   "f33d7c4ba8b4": {
     "FirstSeen": "2026-07-22T18:29:15.4724889+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "1Password",
     "Title": "Senior .Net/C# Developer, SaaS Manager",
     "Url": "https://jobs.lever.co/1password"
@@ -17367,6 +17714,12 @@
     "Title": "Senior Software Engineer \u00E2\u0080\u0094 Kubernetes Control Plane",
     "Url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-kubernetes-control-plane-buoyant-1137713"
   },
+  "f4867618c484": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238"
+  },
   "f48b4ed5a190": {
     "FirstSeen": "2026-08-17T10:56:46.1883519+00:00",
     "LastSeen": "2026-08-21T10:57:11.8800872+00:00",
@@ -17376,7 +17729,7 @@
   },
   "f49f0ceaf487": {
     "FirstSeen": "2026-11-12T18:29:47.2778853+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "ShyftOff",
     "Title": "Customer Service Representative",
     "Url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
@@ -17425,6 +17778,7 @@
   },
   "f547cd691e0f": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Jobgether",
     "Title": "Client Account Executive",
     "Url": "https://remoteOK.com/remote-jobs/remote-client-account-executive-jobgether-1138156"
@@ -17748,7 +18102,7 @@
   },
   "f9c6afdde291": {
     "FirstSeen": "2026-11-13T17:57:12.1548672+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Lemon.io",
     "Title": "Senior Data Engineer",
     "Url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
@@ -17822,13 +18176,14 @@
   },
   "fa72bb89d6a2": {
     "FirstSeen": "2026-11-06T17:37:35.9695051+00:00",
-    "LastSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "TELUS Digital",
     "Title": "Content Reviewer - United States",
     "Url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166"
   },
   "fa75dabd34c1": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Warner Music Group",
     "Title": "Director of Software Engineering",
     "Url": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173"
@@ -17867,6 +18222,12 @@
     "Company": "Christian Tech Jobs",
     "Title": "Product Marketing Manager",
     "Url": "https://www.christiantechjobs.io/christian-jobs/product-marketing-manager-remodel-health-1838"
+  },
+  "fadbb3416727": {
+    "FirstSeen": "2026-11-30T23:31:12.7418441+00:00",
+    "Company": "Truelogic Software",
+    "Title": "Senior Product Designer - Travel \u0026 Hospitality",
+    "Url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-travel-hospitality-truelogic-software-1138334"
   },
   "fae58edbdd2d": {
     "FirstSeen": "2026-07-20T12:31:27.5852581+00:00",
@@ -18041,6 +18402,7 @@
   },
   "fd9d065f2560": {
     "FirstSeen": "2026-11-27T19:34:12.1546936+00:00",
+    "LastSeen": "2026-11-30T23:31:12.7418441+00:00",
     "Company": "Welo Data",
     "Title": "Brazilian Subject Matter Expert in Games, Puzzles \u0026 Play",
     "Url": "https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-games-puzzles-play-welo-data-1138162"
