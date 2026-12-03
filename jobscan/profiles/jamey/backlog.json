@@ -1,109 +1,59 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-02T08:09:06.7216606+00:00",
+  "generated": "2026-12-03T12:46:21.906579+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 153,
-    "New": 25,
-    "Rejected": 21
+    "Seen": 151,
+    "New": 45,
+    "Rejected": 43
   },
   "hits": [
     {
-      "id": "64b0458c9b54",
-      "score": 87,
-      "priority": true,
-      "company": "Luxury Presence",
-      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+      "id": "acb1b5fd98a3",
+      "score": 60,
+      "priority": false,
+      "company": "Urrly",
+      "title": "Senior Customer Success Manager, Health Plans",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
       "location": "US Only",
-      "comp": "$250K-$250K",
+      "comp": "$160K-$160K",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 30/35: architect, aws, llm, node, postgres, rag, react, typescript",
-        "domain 7/15: saas",
-        "level 15/15: principal/staff tier",
-        "comp 10/10: $250,000-$250,000, well over floor",
+        "stack 6/35: rag, saas, scala",
+        "domain 15/15: healthcare",
+        "level 12/15: senior/lead tier",
+        "comp 7/10: $160,000-$160,000, clears floor",
         "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
       ],
-      "flags": [
-        "agentic-primary: AI fleet is the qualification here"
-      ]
+      "flags": []
     },
     {
-      "id": "c0cf1b5ade99",
-      "score": 65,
+      "id": "f560ecabda25",
+      "score": 53,
       "priority": false,
-      "company": "M3USA",
-      "title": "Vice President, Technology and Product (Remote)",
-      "url": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
-      "location": "US Only",
+      "company": "EULER",
+      "title": "Support Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+      "location": "Worldwide",
       "comp": "not stated",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 17/35: .net, architect, aws, llm, scala",
+        "stack 8/35: aws, saas, scala",
         "domain 15/15: healthcare",
         "level 6/15: level unclear from title",
         "comp 4/10: not stated, ask",
-        "freshness 10/10: 2d old",
-        "remote 8/10: remote",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "12ca3d230136",
-      "score": 54,
-      "priority": false,
-      "company": "Oportun",
-      "title": "Senior Accountant (R14389)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
-      "location": "Asia",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 5/35: aws, rag, scala",
-        "domain 13/15: mission",
-        "level 12/15: senior/lead tier",
-        "comp 4/10: not stated, ask",
         "freshness 10/10: 1d old",
         "remote 8/10: remote",
         "ai 2/5: neutral"
       ],
       "flags": []
-    },
-    {
-      "id": "cf7325f48bd0",
-      "score": 47,
-      "priority": false,
-      "company": "Christian Tech Jobs",
-      "title": "Account Manager",
-      "url": "https://www.christiantechjobs.io/christian-jobs/remote-account-manager-christianity-today-1906",
-      "location": "",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "rss",
-      "domain": "mission",
-      "why": [
-        "stack 4/35: react",
-        "domain 13/15: mission",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 0d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": [
-        "check the 990: nonprofit band may be aspirational"
-      ]
     }
   ]
 }

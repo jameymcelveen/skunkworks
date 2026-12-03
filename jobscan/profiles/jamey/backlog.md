@@ -1,123 +1,67 @@
 # Backlog
 
-Generated 2026-12-02 08:09 UTC. Sources scanned: 6. Postings seen: 153. Filtered out: 21. New since last run: 25.
+Generated 2026-12-03 12:46 UTC. Sources scanned: 6. Postings seen: 151. Filtered out: 43. New since last run: 45.
 
 Review, then say go on the ones worth a kit. Kits are never automatic.
 
 | # | Score | Company | Role | Comp | Where | Age |
 |---|-------|---------|------|------|-------|-----|
-| 1 **P** | 87 | Luxury Presence | [Staff Product Engineer, Client Market…](https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379) | $250K-$250K | US Only | 1d old |
-| 2 | 65 | M3USA | [Vice President, Technology and Produc…](https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359) | not stated | US Only | 2d old |
-| 3 | 54 | Oportun | [Senior Accountant (R14389)](https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369) | not stated | Asia | 1d old |
-| 4 | 47 | Christian Tech Jobs | [Account Manager](https://www.christiantechjobs.io/christian-jobs/remote-account-manager-christianity-today-1906) | not stated | ? | 0d old |
+| 1 | 60 | Urrly | [Senior Customer Success Manager, Heal…](https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435) | $160K-$160K | US Only | 1d old |
+| 2 | 53 | EULER | [Support Engineer](https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415) | not stated | Worldwide | 1d old |
 
 **P** = priority tier (score >= 70).
 
 ---
 
-## 1. Luxury Presence : Staff Product Engineer, Client Marketing - US (Remote)  `87`
+## 1. Urrly : Senior Customer Success Manager, Health Plans  `60`
 
-https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379
+https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435
 
-- **Comp:** $250K-$250K
+- **Comp:** $160K-$160K
 - **Location:** US Only
 - **Day shape:** build
 - **Source:** remoteok
-- **id:** `64b0458c9b54`
-- **FLAG:** agentic-primary: AI fleet is the qualification here
+- **id:** `acb1b5fd98a3`
 
 **Why this scored:**
 
-- stack 30/35: architect, aws, llm, node, postgres, rag, react, typescript
-- domain 7/15: saas
-- level 15/15: principal/staff tier
-- comp 10/10: $250,000-$250,000, well over floor
+- stack 6/35: rag, saas, scala
+- domain 15/15: healthcare
+- level 12/15: senior/lead tier
+- comp 7/10: $160,000-$160,000, clears floor
 - freshness 10/10: 1d old
-- remote 10/10: remote-first language
-- ai 5/5: AI-positive language
+- remote 8/10: remote
+- ai 2/5: neutral
 
-> Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business. The Opportunity Client Marketing i…
+> Senior Customer Success Manager, Health Plans Own the health-plan relationship, the launch, and the results - and help a growing AI healthcare company turn complex client programs into lasting value. About the Company Our client helps health plans engage, support, and guide their members through complex healthcare journeys. Its AI-native platform combines intelligent agents, healthcare data, anal…
 
-**Go:** `make kit ID=64b0458c9b54`
+**Go:** `make kit ID=acb1b5fd98a3`
 
 ---
 
-## 2. M3USA : Vice President, Technology and Product (Remote)  `65`
+## 2. EULER : Support Engineer  `53`
 
-https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359
+https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415
 
 - **Comp:** not stated
-- **Location:** US Only
+- **Location:** Worldwide
 - **Day shape:** build
 - **Source:** remoteok
-- **id:** `c0cf1b5ade99`
+- **id:** `f560ecabda25`
 
 **Why this scored:**
 
-- stack 17/35: .net, architect, aws, llm, scala
+- stack 8/35: aws, saas, scala
 - domain 15/15: healthcare
 - level 6/15: level unclear from title
 - comp 4/10: not stated, ask
-- freshness 10/10: 2d old
-- remote 8/10: remote
-- ai 5/5: AI-positive language
-
-> Company Description About M3: Â A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 …
-
-**Go:** `make kit ID=c0cf1b5ade99`
-
----
-
-## 3. Oportun : Senior Accountant (R14389)  `54`
-
-https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369
-
-- **Comp:** not stated
-- **Location:** Asia
-- **Day shape:** build
-- **Source:** remoteok
-- **id:** `12ca3d230136`
-
-**Why this scored:**
-
-- stack 5/35: aws, rag, scala
-- domain 13/15: mission
-- level 12/15: senior/lead tier
-- comp 4/10: not stated, ask
 - freshness 10/10: 1d old
 - remote 8/10: remote
 - ai 2/5: neutral
 
-> Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members m…
+> Support Engineer Location: Remote (EMEA timezone) / Remote (PST timezone) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and outdated CRMs - tools never built for partnerships at scale. The result? Wasted time, lost deals, and inefficiencies that kill growth. EULER is the AI-native PRM f…
 
-**Go:** `make kit ID=12ca3d230136`
-
----
-
-## 4. Christian Tech Jobs : Account Manager  `47`
-
-https://www.christiantechjobs.io/christian-jobs/remote-account-manager-christianity-today-1906
-
-- **Comp:** not stated
-- **Location:** not stated
-- **Day shape:** build
-- **Source:** rss
-- **id:** `cf7325f48bd0`
-- **FLAG:** check the 990: nonprofit band may be aspirational
-
-**Why this scored:**
-
-- stack 4/35: react
-- domain 13/15: mission
-- level 6/15: level unclear from title
-- comp 4/10: not stated, ask
-- freshness 10/10: 0d old
-- remote 8/10: remote
-- ai 2/5: neutral
-
-> Christianity Today — Remote Tags: Sales • Remote Description Christianity Today (CT) is seeking an organized, proactive, and customer-focused Account Manager to oversee advertiser retention, manage campaign execution, and serve as the primary point of contact for inbound advertising inquiries. This role is ideal for an early-career media professional who excels at client relations, detail-oriente…
-
-**Go:** `make kit ID=cf7325f48bd0`
+**Go:** `make kit ID=f560ecabda25`
 
 ---
 
