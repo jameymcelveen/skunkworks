@@ -1,21 +1,21 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-07T23:56:22.5335613+00:00",
+  "generated": "2026-12-08T22:00:09.1688003+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 149,
-    "New": 98,
-    "Rejected": 85
+    "Seen": 152,
+    "New": 32,
+    "Rejected": 29
   },
   "hits": [
     {
-      "id": "e29bbc9f6cba",
+      "id": "b7462f7e838f",
       "score": 76,
       "priority": true,
       "company": "Grafana Labs",
-      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
       "location": "Europe",
       "comp": "not stated",
       "day_shape": "build",
@@ -33,284 +33,52 @@
       "flags": []
     },
     {
-      "id": "595f6519a2c6",
-      "score": 76,
-      "priority": true,
-      "company": "Grafana Labs",
-      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-      "location": "Europe",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 19/35: ai agent, aws, azure, docker, kubernetes, llm, rag, scala",
-        "domain 13/15: mission",
-        "level 15/15: principal/staff tier",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "3f807ddb9695",
-      "score": 76,
-      "priority": true,
-      "company": "Grafana Labs",
-      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
-      "location": "UK Only",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 19/35: ai agent, aws, azure, docker, kubernetes, llm, rag, scala",
-        "domain 13/15: mission",
-        "level 15/15: principal/staff tier",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "ab76f3a5ac38",
-      "score": 76,
-      "priority": true,
-      "company": "Assignar",
-      "title": "Forward Deployed Engineer (Brisbane)",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-      "location": "Oceania",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 35/35: ai agent, architect, ci/cd, eks, github actions, postgres, rag, react",
-        "domain 13/15: mission",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 2d old",
-        "remote 3/10: hybrid",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": [
-        "agentic-primary: AI fleet is the qualification here"
-      ]
-    },
-    {
-      "id": "5c54e63480fc",
-      "score": 73,
-      "priority": true,
-      "company": "Cribl",
-      "title": "Senior Staff Technical Program Manager, Observability",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
-      "location": "US Only",
-      "comp": "$239K-$239K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 19/35: aws, azure, opentelemetry, saas",
-        "domain 7/15: saas",
-        "level 15/15: principal/staff tier",
-        "comp 10/10: $239,000-$239,000, well over floor",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "39c9c08fdf38",
-      "score": 72,
-      "priority": true,
-      "company": "BHG Financial",
-      "title": "Software Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "location": "Remote, Florida",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 35/35: .net, architect, asp.net, azure, c#, ci/cd, docker, entity framework",
-        "domain 7/15: saas",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "b2f64284434a",
-      "score": 70,
-      "priority": true,
-      "company": "Twilio",
-      "title": "Staff Software Engineer, Developer Success",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
-      "location": "US Only",
-      "comp": "$206K-$257K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 7/35: architect, rag, typescript",
-        "domain 13/15: mission",
-        "level 15/15: principal/staff tier",
-        "comp 10/10: $206,000-$257,500, well over floor",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "235d1b575b0b",
-      "score": 63,
+      "id": "90646119277d",
+      "score": 50,
       "priority": false,
-      "company": "Coinbase",
-      "title": "Senior Data Scientist, Platform",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
+      "company": "ECP",
+      "title": "Sales Development Representative",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
       "location": "US Only",
-      "comp": "$212K-$212K",
+      "comp": "not stated",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 12/35: ai agent, aws, etl, python",
-        "domain 7/15: saas",
-        "level 12/15: senior/lead tier",
-        "comp 10/10: $212,200-$212,200, well over floor",
-        "freshness 10/10: 3d old",
-        "remote 10/10: remote-first language",
-        "ai 2/5: neutral"
-      ],
-      "flags": [
-        "agentic-primary: AI fleet is the qualification here"
-      ]
-    },
-    {
-      "id": "56eaec41a9e7",
-      "score": 55,
-      "priority": false,
-      "company": "Advantmed",
-      "title": "Collaborative Physician Mississippi",
-      "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
-      "location": "Remote",
-      "comp": "$200K-$200K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 4/35: electron, rag, scala",
+        "stack 5/35: rag, saas",
         "domain 15/15: healthcare",
         "level 6/15: level unclear from title",
-        "comp 10/10: $200,000-$200,000, well over floor",
-        "freshness 10/10: 2d old",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
         "remote 8/10: remote",
         "ai 2/5: neutral"
       ],
       "flags": []
     },
     {
-      "id": "9743363e2ebd",
-      "score": 51,
+      "id": "38a70c9e1376",
+      "score": 46,
       "priority": false,
-      "company": "Ramp",
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "location": "Remote",
-      "comp": "$275K-$275K",
+      "company": "Christian Tech Jobs",
+      "title": "IT Manager",
+      "url": "https://www.christiantechjobs.io/christian-jobs/it-manager-go-project-1914",
+      "location": "",
+      "comp": "not stated",
       "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
+      "source": "rss",
+      "domain": "mission",
       "why": [
-        "stack 14/35: architect, eks, rag, saas, scala",
-        "domain 7/15: saas",
+        "stack 4/35: llm, scala",
+        "domain 15/15: healthcare",
         "level 6/15: level unclear from title",
-        "comp 10/10: $275,000-$275,000, well over floor",
-        "freshness 10/10: 3d old",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 0d old",
         "remote 2/10: unclear",
-        "ai 2/5: neutral"
+        "ai 5/5: AI-positive language"
       ],
-      "flags": []
-    },
-    {
-      "id": "32cf1ce4129c",
-      "score": 49,
-      "priority": false,
-      "company": "EULER",
-      "title": "Product Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-      "location": "Worldwide",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 6/35: rag, saas, scala",
-        "domain 13/15: mission",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 2d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "34c05a811fe9",
-      "score": 48,
-      "priority": false,
-      "company": "Nagarro",
-      "title": "Senior Staff Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
-      "location": "Canada Only",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 2/35: python, snowflake",
-        "domain 7/15: saas",
-        "level 15/15: principal/staff tier",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 3d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "734a39def8b0",
-      "score": 45,
-      "priority": false,
-      "company": "GNO Partners",
-      "title": "Amazon PPC \u0026 Brand Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
-      "location": "Asia",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 6/35: architect, node",
-        "domain 7/15: saas",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 2d old",
-        "remote 10/10: remote-first language",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
+      "flags": [
+        "check the 990: nonprofit band may be aspirational"
+      ]
     }
   ]
 }
