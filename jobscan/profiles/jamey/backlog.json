@@ -1,30 +1,103 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-08T22:00:09.1688003+00:00",
+  "generated": "2026-12-10T01:01:04.0329458+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 152,
-    "New": 32,
-    "Rejected": 29
+    "Seen": 151,
+    "New": 47,
+    "Rejected": 40
   },
   "hits": [
     {
-      "id": "b7462f7e838f",
-      "score": 76,
+      "id": "9e5282dc4624",
+      "score": 74,
       "priority": true,
-      "company": "Grafana Labs",
-      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
-      "location": "Europe",
+      "company": "Twilio",
+      "title": "Staff, Software Engineer (L4)",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740",
+      "location": "Canada Only",
+      "comp": "$205K-$205K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 17/35: architect, aws, etl, rag, react, scala, typescript",
+        "domain 7/15: saas",
+        "level 15/15: principal/staff tier",
+        "comp 10/10: $205,100-$205,100, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 10/10: remote-first language",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    },
+    {
+      "id": "5820fd5a8369",
+      "score": 72,
+      "priority": true,
+      "company": "Twilio",
+      "title": "Architect, Software Engineering",
+      "url": "https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742",
+      "location": "US Only",
+      "comp": "$274K-$308K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 18/35: architect, aws, kafka, kubernetes, multi-tenant, python, rag, scala",
+        "domain 7/15: saas",
+        "level 15/15: principal/staff tier",
+        "comp 10/10: $274,240-$308,520, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 10/10: remote-first language",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "c79cd0e53a79",
+      "score": 67,
+      "priority": false,
+      "company": "Christian Tech Jobs",
+      "title": "Senior Director, Product Management",
+      "url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-director-product-management-harpercollins-christian-publishing-1917",
+      "location": "",
+      "comp": "$175K-$195K",
+      "day_shape": "build",
+      "source": "rss",
+      "domain": "mission",
+      "why": [
+        "stack 9/35: architect, llm, rag, scala",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 10/10: $175,000-$195,000, well over floor",
+        "freshness 10/10: 0d old",
+        "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "check the 990: nonprofit band may be aspirational"
+      ]
+    },
+    {
+      "id": "d2217acced93",
+      "score": 63,
+      "priority": false,
+      "company": "BAD Marketing",
+      "title": "Account Manager, Local Lead Generation",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
+      "location": "US Only",
       "comp": "not stated",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 19/35: ai agent, aws, azure, docker, kubernetes, llm, rag, scala",
+        "stack 9/35: llm, react",
         "domain 13/15: mission",
-        "level 15/15: principal/staff tier",
+        "level 12/15: senior/lead tier",
         "comp 4/10: not stated, ask",
         "freshness 10/10: 1d old",
         "remote 10/10: remote-first language",
@@ -33,52 +106,75 @@
       "flags": []
     },
     {
-      "id": "90646119277d",
+      "id": "2e8c130a8078",
       "score": 50,
       "priority": false,
-      "company": "ECP",
-      "title": "Sales Development Representative",
-      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+      "company": "Deblock",
+      "title": "Partnerships Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+      "location": "Remote",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 4/35: react",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
+        "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    },
+    {
+      "id": "c5044cf5b3a6",
+      "score": 46,
+      "priority": false,
+      "company": "M-Files",
+      "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+      "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
       "location": "US Only",
       "comp": "not stated",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 5/35: rag, saas",
-        "domain 15/15: healthcare",
+        "stack 6/35: architect, etl, rag, scala",
+        "domain 7/15: saas",
         "level 6/15: level unclear from title",
         "comp 4/10: not stated, ask",
         "freshness 10/10: 1d old",
         "remote 8/10: remote",
-        "ai 2/5: neutral"
+        "ai 5/5: AI-positive language"
       ],
       "flags": []
     },
     {
-      "id": "38a70c9e1376",
-      "score": 46,
+      "id": "798d8ec6b435",
+      "score": 45,
       "priority": false,
-      "company": "Christian Tech Jobs",
-      "title": "IT Manager",
-      "url": "https://www.christiantechjobs.io/christian-jobs/it-manager-go-project-1914",
-      "location": "",
+      "company": "JumpCloud",
+      "title": "Partner Account Executive SMB North America Region India",
+      "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+      "location": "Bangalore, India - Remote",
       "comp": "not stated",
       "day_shape": "build",
-      "source": "rss",
-      "domain": "mission",
+      "source": "remoteok",
+      "domain": "saas",
       "why": [
-        "stack 4/35: llm, scala",
+        "stack 5/35: ai agent, saas",
         "domain 15/15: healthcare",
         "level 6/15: level unclear from title",
         "comp 4/10: not stated, ask",
-        "freshness 10/10: 0d old",
-        "remote 2/10: unclear",
-        "ai 5/5: AI-positive language"
+        "freshness 10/10: 2d old",
+        "remote 3/10: hybrid",
+        "ai 2/5: neutral"
       ],
-      "flags": [
-        "check the 990: nonprofit band may be aspirational"
-      ]
+      "flags": []
     }
   ]
 }
