@@ -1,109 +1,12 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-11T03:42:16.9690537+00:00",
+  "generated": "2026-12-12T03:34:56.1625813+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 153,
-    "New": 37,
-    "Rejected": 33
+    "Seen": 151,
+    "New": 20,
+    "Rejected": 20
   },
-  "hits": [
-    {
-      "id": "badaf9a50c5c",
-      "score": 85,
-      "priority": true,
-      "company": "Shortcut",
-      "title": "Senior Product Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-      "location": "US Only",
-      "comp": "$195K-$195K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 25/35: ai agent, architect, aws, llm, node, postgres, rag, saas",
-        "domain 13/15: mission",
-        "level 12/15: senior/lead tier",
-        "comp 10/10: $195,000-$195,000, well over floor",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": [
-        "agentic-primary: AI fleet is the qualification here"
-      ]
-    },
-    {
-      "id": "fc1bfb541080",
-      "score": 68,
-      "priority": false,
-      "company": "Salesloft",
-      "title": "Principal Revenue Enablement Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
-      "location": "US Only",
-      "comp": "$170K-$170K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 5/35: ai agent, rag, saas",
-        "domain 13/15: mission",
-        "level 15/15: principal/staff tier",
-        "comp 10/10: $170,000-$170,000, well over floor",
-        "freshness 10/10: 2d old",
-        "remote 10/10: remote-first language",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "7d3633499dc7",
-      "score": 54,
-      "priority": false,
-      "company": "Graylog",
-      "title": "Senior Detection Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
-      "location": "US Only",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 9/35: ai agent, ci/cd, python, rag, react, scala",
-        "domain 7/15: saas",
-        "level 12/15: senior/lead tier",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "167527c92eca",
-      "score": 45,
-      "priority": false,
-      "company": "Christian Tech Jobs",
-      "title": "Product Manager, Workday Platform",
-      "url": "https://www.christiantechjobs.io/christian-jobs/product-manager-workday-platform-international-justice-mission-1919",
-      "location": "",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "rss",
-      "domain": "mission",
-      "why": [
-        "stack 7/35: architect, rag, scala",
-        "domain 13/15: mission",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 0d old",
-        "remote 3/10: hybrid",
-        "ai 2/5: neutral"
-      ],
-      "flags": [
-        "check the 990: nonprofit band may be aspirational"
-      ]
-    }
-  ]
+  "hits": []
 }
