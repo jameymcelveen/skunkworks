@@ -1,12 +1,61 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-12T03:34:56.1625813+00:00",
+  "generated": "2026-12-15T07:51:25.3102548+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 151,
-    "New": 20,
-    "Rejected": 20
+    "Seen": 148,
+    "New": 30,
+    "Rejected": 28
   },
-  "hits": []
+  "hits": [
+    {
+      "id": "88f35603e4cc",
+      "score": 83,
+      "priority": true,
+      "company": "Climavision",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "location": "US Only",
+      "comp": "$160K-$160K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 35/35: .net, architect, asp.net, aws, azure, c#, ci/cd, docker",
+        "domain 7/15: saas",
+        "level 12/15: senior/lead tier",
+        "comp 7/10: $160,000-$160,000, clears floor",
+        "freshness 10/10: 3d old",
+        "remote 10/10: remote-first language",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "c69bad9cf93d",
+      "score": 75,
+      "priority": true,
+      "company": "Twilio",
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+      "location": "US Only",
+      "comp": "$257K-$257K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 10/35: ai agent, llm, mcp, multi-tenant, rag",
+        "domain 15/15: healthcare",
+        "level 15/15: principal/staff tier",
+        "comp 10/10: $257,500-$257,500, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 10/10: remote-first language",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    }
+  ]
 }

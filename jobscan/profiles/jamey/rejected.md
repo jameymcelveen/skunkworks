@@ -1,40 +1,42 @@
-# Rejected  (20)
+# Rejected  (28)
 
-Generated 2026-12-12 03:34 UTC. Audit trail for the three-line filter.
+Generated 2026-12-15 07:51 UTC. Audit trail for the three-line filter.
 If something good is in here, the filter is wrong. Fix `profile.jsonc`, not the posting.
 
-## location  (15)
+## location  (24)
 
-- **SentiLink** : Account Executive, Gig Economy <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867
-- **SentiLink** : Account Executive, Retail <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866
-- **SentiLink** : Account Executive, Insurance <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865
-- **Tailscale** : Director, Production Engineering <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861
-- **Everpure** : Partner Solutions Architect, Public Sector <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859
-- **Elation Health** : Director, Customer Services <br> `location: onsite in Worldwide, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858
-- **Vonage** : Senior Creative Director <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857
-- **Gravity Global** : Copywriter <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856
-- **Ergomed** : Study Start Up and Regulatory Affairs Speci… <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855
-- **Coder Technologies Inc.** : Senior Product Marketing Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853
-- **ClickHouse** : Enterprise Account Executive - Midwest <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852
-- **Coder Technologies Inc.** : Senior Design Engineer <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851
-- **Ergomed** : Manager Study Start Up and Regulatory Affai… <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849
-- **The Nielsen Company** : Senior Security AI Solutions Engineer <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844
-- **EVERSANA** : Sr. Financial Analyst <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843
+- **Ensono** : AI Software Engineer <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911
+- **GitLab** : Staff Backend Engineer, SF Extensibility an… <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909
+- **ClickHouse** : Regional Sales Director - Commercial, New Y… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908
+- **GitLab** : Staff Backend Engineer, Unified Search and … <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907
+- **GitLab** : Senior Backend Engineer, GitLab Orbit <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905
+- **Pantheon Systems, Inc** : Senior IT Systems Engineer <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904
+- **Paxos** : Staff Software Engineer, Blockchain <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896
+- **Datadog** : Senior Partner Manager - Alliances (DACH) <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895
+- **Everpure** : National Partner Manager - Managed Services… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893
+- **Salsify** : Senior Product Marketing Manager (maternity… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892
+- **Qualtrics** : Senior Product Marketing Manager, Retail <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891
+- **Model N** : Sr. Revenue Management Services Advisor <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889
+- **Lyra Health** : Project Manager, Commercialization <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887
+- **Ergomed** : PV Project Director <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884
+- **The Nielsen Company** : Executive Business Partner (Executive Assis… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883
+- **Benzinga** : Advertising Content Intern <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882
+- **BETSOL** : Staff Engineer - Contact Center Call Routin… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881
+- **QAD, Inc.** : Revenue Operations Analyst <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879
+- **M-Files** : Account Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-manager-m-files-1138878
+- **AppZen** : Enterprise Account Executive - US <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877
+- **Lucidworks** : Client Success Engineer <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876
+- **Metabase** : Senior Accounting Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873
+- **Ergomed** : Senior Brand Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870
+- **Pave Bank** : Content Marketer <br> `location: onsite in Kuala Lumpur, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869
 
 ## quals  (2)
 
-- **D2B** : Business Operations & Admin Coordinator <br> `quals: only adjacent overlap (rag), no primary stack` <br> https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848
-- **Turing Enterprise Inc.** : Real Estate & Property Law Specialist <br> `quals: only adjacent overlap (llm), no primary stack` <br> https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846
+- **Christian Tech Jobs** : Senior Developer <br> `quals: no load-bearing stack overlap in requirements` <br> https://www.christiantechjobs.io/christian-jobs/remote-senior-developer-dont-panic-1921
+- **AECOM** : Senior Mechanical Engineer - US Remote <br> `quals: no load-bearing stack overlap in requirements` <br> https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885
 
-## level  (1)
+## gap-gated on required quals  (2)
 
-- **Protective Life** : Senior Internal Wholesaler- Protection & Re… <br> `level: 'Senior Internal Wholesaler- Protection & Retirement (Remote)' reads junior` <br> https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863
-
-## gap-gated on required quals  (1)
-
-- **Chaos** : Senior Enterprise Account Executive, UK <br> `gap-gated on required quals: rust` <br> https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850
-
-## comp  (1)
-
-- **Transfr** : Financial Analyst <br> `comp: tops out at $100,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847
+- **Turing Enterprise Inc.** : Shipping Receiving and Inventory Clerks <br> `gap-gated on required quals: rust` <br> https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875
+- **Hostaway** : Sales Manager (Account Executives) - 100% R… <br> `gap-gated on required quals: salesforce` <br> https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871
 
