@@ -1,94 +1,94 @@
 # Backlog
 
-Generated 2026-12-16 19:59 UTC. Sources scanned: 6. Postings seen: 148. Filtered out: 17. New since last run: 20.
+Generated 2026-12-17 16:46 UTC. Sources scanned: 6. Postings seen: 147. Filtered out: 19. New since last run: 22.
 
 Review, then say go on the ones worth a kit. Kits are never automatic.
 
 | # | Score | Company | Role | Comp | Where | Age |
 |---|-------|---------|------|------|-------|-----|
-| 1 **P** | 75 | BrowserStack | [Lead Engineer - Customer Engineering …](https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989) | not stated | Asia | 1d old |
-| 2 | 62 | BrowserStack | [Senior SDE - Customer Engineering | A…](https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002) | not stated | Asia | 1d old |
-| 3 | 51 | Tricentis | [Lead Customer Value Consultant - Germ…](https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010) | not stated | Europe | 1d old |
+| 1 | 60 | VetsEZ | [HealthShare Engineer (Remote Opportun…](https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034) | not stated | US Only | 1d old |
+| 2 | 58 | NielsenIQ | [Sr. Director, Sales - Retail Analytics](https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033) | $155K-$155K | US Only | 1d old |
+| 3 | 51 | CrowdStrike | [Corporate Account Executive (Remote, …](https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044) | not stated | Oceania | 1d old |
 
 **P** = priority tier (score >= 70).
 
 ---
 
-## 1. BrowserStack : Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales  `75`
+## 1. VetsEZ : HealthShare Engineer (Remote Opportunity)  `60`
 
-https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
+https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034
 
 - **Comp:** not stated
-- **Location:** Asia
+- **Location:** US Only
 - **Day shape:** build
 - **Source:** remoteok
-- **id:** `6622303a30aa`
+- **id:** `ecf9453d79b9`
 
 **Why this scored:**
 
-- stack 24/35: architect, azure, c#, python, rag, saas
-- domain 13/15: mission
-- level 12/15: senior/lead tier
-- comp 4/10: not stated, ask
-- freshness 10/10: 1d old
-- remote 10/10: remote-first language
-- ai 2/5: neutral
-
-> Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instan…
-
-**Go:** `make kit ID=6622303a30aa`
-
----
-
-## 2. BrowserStack : Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |  `62`
-
-https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
-
-- **Comp:** not stated
-- **Location:** Asia
-- **Day shape:** build
-- **Source:** remoteok
-- **id:** `b3ebc94882c2`
-
-**Why this scored:**
-
-- stack 11/35: architect, c#, python, rag, saas, scala
-- domain 13/15: mission
-- level 12/15: senior/lead tier
-- comp 4/10: not stated, ask
-- freshness 10/10: 1d old
-- remote 10/10: remote-first language
-- ai 2/5: neutral
-
-> Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instan…
-
-**Go:** `make kit ID=b3ebc94882c2`
-
----
-
-## 3. Tricentis : Lead Customer Value Consultant - Germany  `51`
-
-https://remoteOK.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010
-
-- **Comp:** not stated
-- **Location:** Europe
-- **Day shape:** build
-- **Source:** remoteok
-- **id:** `962a93344644`
-
-**Why this scored:**
-
-- stack 8/35: aws, saas, scala
+- stack 21/35: architect, aws, azure, ci/cd, linux, python
 - domain 7/15: saas
+- level 6/15: level unclear from title
+- comp 4/10: not stated, ask
+- freshness 10/10: 1d old
+- remote 10/10: remote-first language
+- ai 2/5: neutral
+
+> We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware technologies, with a focus on production support, automation, CI/CD, and infrastructure reliability. The…
+
+**Go:** `make kit ID=ecf9453d79b9`
+
+---
+
+## 2. NielsenIQ : Sr. Director, Sales - Retail Analytics  `58`
+
+https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033
+
+- **Comp:** $155K-$155K
+- **Location:** US Only
+- **Day shape:** build
+- **Source:** remoteok
+- **id:** `cd1deea1108e`
+
+**Why this scored:**
+
+- stack 4/35: aws, rag
+- domain 15/15: healthcare
 - level 12/15: senior/lead tier
+- comp 7/10: $155,000-$155,000, clears floor
+- freshness 10/10: 1d old
+- remote 8/10: remote
+- ai 2/5: neutral
+
+> Company Description R26_0029836 Location:Â Remote in US, must be in US at time of application to be considered. Job Description About this job At NielsenIQ (NIQ), you will play an important role in driving strategic new-business opportunities across our Retail Merchandising Analytics business. As a Sr. Director, Sales, you will support complex enterprise sales pursuits with major retail organizat…
+
+**Go:** `make kit ID=cd1deea1108e`
+
+---
+
+## 3. CrowdStrike : Corporate Account Executive (Remote, NZD)  `51`
+
+https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044
+
+- **Comp:** not stated
+- **Location:** Oceania
+- **Day shape:** build
+- **Source:** remoteok
+- **id:** `ab0ebc3b2461`
+
+**Why this scored:**
+
+- stack 8/35: architect, eks, rag, saas
+- domain 13/15: mission
+- level 6/15: level unclear from title
 - comp 4/10: not stated, ask
 - freshness 10/10: 1d old
 - remote 8/10: remote
 - ai 2/5: neutral
 
-> Job title: Lead Customer Value ConsultantÂ - Germany Â Location: Germany - remote Â Language requirements: English â fluent, German â native/fluent Â Â This is a remote role for candidates residing in Germany. Â Â WHO WE ARE Â At Tricentis, weâre redefining whatâs possible in software testing and quality engineering. Our AI-driven, codeless, and continuous testing platform empowers enterp…
+> As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…
 
-**Go:** `make kit ID=962a93344644`
+**Go:** `make kit ID=ab0ebc3b2461`
 
 ---
 
