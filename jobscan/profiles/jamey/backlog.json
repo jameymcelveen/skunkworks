@@ -1,82 +1,12 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-17T16:46:54.0529642+00:00",
+  "generated": "2026-12-18T16:26:09.2803284+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 147,
-    "New": 22,
-    "Rejected": 19
+    "Seen": 148,
+    "New": 23,
+    "Rejected": 23
   },
-  "hits": [
-    {
-      "id": "ecf9453d79b9",
-      "score": 60,
-      "priority": false,
-      "company": "VetsEZ",
-      "title": "HealthShare Engineer (Remote Opportunity)",
-      "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-      "location": "US Only",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 21/35: architect, aws, azure, ci/cd, linux, python",
-        "domain 7/15: saas",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 10/10: remote-first language",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "cd1deea1108e",
-      "score": 58,
-      "priority": false,
-      "company": "NielsenIQ",
-      "title": "Sr. Director, Sales - Retail Analytics",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
-      "location": "US Only",
-      "comp": "$155K-$155K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 4/35: aws, rag",
-        "domain 15/15: healthcare",
-        "level 12/15: senior/lead tier",
-        "comp 7/10: $155,000-$155,000, clears floor",
-        "freshness 10/10: 1d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "ab0ebc3b2461",
-      "score": 51,
-      "priority": false,
-      "company": "CrowdStrike",
-      "title": "Corporate Account Executive (Remote, NZD)",
-      "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
-      "location": "Oceania",
-      "comp": "not stated",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 8/35: architect, eks, rag, saas",
-        "domain 13/15: mission",
-        "level 6/15: level unclear from title",
-        "comp 4/10: not stated, ask",
-        "freshness 10/10: 1d old",
-        "remote 8/10: remote",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    }
-  ]
+  "hits": []
 }

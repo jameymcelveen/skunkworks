@@ -1,27 +1,37 @@
-# Rejected  (19)
+# Rejected  (23)
 
-Generated 2026-12-17 16:46 UTC. Audit trail for the three-line filter.
+Generated 2026-12-18 16:26 UTC. Audit trail for the three-line filter.
 If something good is in here, the filter is wrong. Fix `profile.jsonc`, not the posting.
 
 ## location  (19)
 
-- **Red Hat** : Principal Technical Support Engineer <br> `location: onsite in Asia, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062
-- **NVIDIA** : Senior Business Development Manager - DSX <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061
-- **CDW** : Lead Sales Operations Specialist <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058
-- **Thomson Reuters** : Sales Executive <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056
-- **NVIDIA** : Manager, Solutions Architecture - FSI Solut… <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053
-- **ClickHouse** : Enterprise Account Executive - Israel <br> `location: onsite in EMEA, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-israel-clickhouse-1139051
-- **Thomson Reuters** : Sales Manager, Growth - Corporates SMB <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sales-manager-growth-corporates-smb-thomson-reuters-1139045
-- **Unisys** : Data Ctr Operations Support <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043
-- **Thomson Reuters** : Customer Success Manager (E-Invoicing) <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038
-- **ClickHouse** : Commercial Account Executive (Korea) <br> `location: onsite in Asia, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036
-- **PerformYard** : Creative Strategy Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035
-- **EVERSANA** : Territory Sales Specialist - CNS - San Anto… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029
-- **Saviynt** : Senior Sales Engineer - Atlanta, GA <br> `location: onsite in US Only, outside 75mi and not remote` <br> https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028
-- **Salsify** : Product Marketing Manager (B2B) <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026
-- **Everpure** : Account Executive, Executive (San Diego) <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022
-- **Saviynt** : Senior Sales Engineer - Ohio <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021
-- **Lyra Health** : Customer Marketing Lead <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019
-- **Magnals** : Scheduling Coordinator <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018
-- **Foodsmart** : Referral Operations Representative (Bilingu… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017
+- **YNAB** : Relentlessly Curious Payments Operations Sp… <br> `location: onsite in USA, not remote and not in range` <br> https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220
+- **CDW** : Senior Product Manager - AI Services <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108
+- **Red Hat** : OpenShift Sales Specialist <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103
+- **Red Hat** : Strategic Accounts Manager 3 <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102
+- **Guidewire** : AI Business Architect -Global Performance S… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100
+- **Unisys** : Senior Teamcenter Application Support Engin… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098
+- **aduna** : Senior Use-Case Lead <br> `location: onsite in UK Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-use-case-lead-aduna-1139097
+- **Thomson Reuters** : Applications Support Analyst <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-applications-support-analyst-thomson-reuters-1139096
+- **Motorola Solutions** : Specialist Solutions II <br> `location: onsite in North America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-specialist-solutions-ii-motorola-solutions-1139095
+- **NVIDIA** : Staff Software Engineer, Full Stack <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093
+- **Syneos Health** : RA Regulatory Lead (Regulatory Consultant i… <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087
+- **Netomi** : SDE II Frontend (Contract) <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
+- **Valsoft Corporation** : Service Operations Lead <br> `location: onsite in Canada Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083
+- **FinStrat Management** : Senior Software Engineer (UI/UX) <br> `location: onsite in Asia, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082
+- **FinStrat Management** : Senior Frontend Engineer (React <br> `location: onsite in Latin America, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081
+- **ClickHouse** : Senior Deal Desk Manager <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074
+- **GitLab** : Strategic Account Executive, France <br> `location: onsite in Europe, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070
+- **Salsify** : Strategic Account Executive (Hunter) <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068
+- **Saviynt** : Territory Account Executive - Indianapolis,… <br> `location: onsite in US Only, not remote and not in range` <br> https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066
+
+## comp  (3)
+
+- **Christian Tech Jobs** : Marketing Coordinator <br> `comp: tops out at $70,000, floor is $135,000` <br> https://www.christiantechjobs.io/christian-jobs/remote-marketing-coordinator-tithe-ly-1926
+- **Christian Tech Jobs** : IT Service Desk Analyst II <br> `comp: tops out at $36,000, floor is $135,000` <br> https://www.christiantechjobs.io/christian-jobs/it-service-desk-analyst-ii-habitat-for-humanity-international-1923
+- **Decile Group** : Agentic Growth & Conversion Specialist (Rem… <br> `comp: tops out at $130,000, floor is $135,000` <br> https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067
+
+## score  (1)
+
+- **Tether Operations Limit…** : Applied Protocol Cryptographer (100% remote) <br> `score: 43, below backlog threshold 45` <br> https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104
 
