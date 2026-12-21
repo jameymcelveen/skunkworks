@@ -1,12 +1,249 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-18T16:26:09.2803284+00:00",
+  "generated": "2026-12-21T19:53:24.3157923+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 148,
-    "New": 23,
-    "Rejected": 23
+    "Seen": 145,
+    "New": 84,
+    "Rejected": 74
   },
-  "hits": []
+  "hits": [
+    {
+      "id": "9376117c62ee",
+      "score": 81,
+      "priority": true,
+      "company": "Motorola Solutions",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "location": "Latin America",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 35/35: .net, angular, architect, asp.net, azure, c#, ci/cd, entity framework",
+        "domain 7/15: saas",
+        "level 12/15: senior/lead tier",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 3d old",
+        "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": []
+    },
+    {
+      "id": "2f7853243ef1",
+      "score": 64,
+      "priority": false,
+      "company": "BrowserStack",
+      "title": "Customer Engineering Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+      "location": "Asia",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 16/35: architect, ci/cd, rag, saas, scala",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
+        "remote 10/10: remote-first language",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": []
+    },
+    {
+      "id": "3c38e195cf33",
+      "score": 62,
+      "priority": false,
+      "company": "Buildertrend",
+      "title": "Senior Manager, Product Design - AI",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "location": "US Only",
+      "comp": "$180K-$210K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 9/35: ai agent, aws, rag, saas",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 10/10: $180,000-$210,000, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 3/10: hybrid",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    },
+    {
+      "id": "df69107e5707",
+      "score": 62,
+      "priority": false,
+      "company": "CrowdStrike",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "location": "US Only",
+      "comp": "$120K-$185K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 10/35: ai agent, kubernetes, llm, python, rag",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 10/10: $120,000-$185,000, well over floor",
+        "freshness 10/10: 2d old",
+        "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
+    },
+    {
+      "id": "6a127d06a354",
+      "score": 61,
+      "priority": false,
+      "company": "Buildertrend",
+      "title": "Senior Product Manager - Financials",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+      "location": "US Only",
+      "comp": "$120K-$180K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 8/35: aws, rag, saas",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 10/10: $120,000-$180,000, well over floor",
+        "freshness 10/10: 1d old",
+        "remote 3/10: hybrid",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": []
+    },
+    {
+      "id": "4bdc944bc927",
+      "score": 58,
+      "priority": false,
+      "company": "Lemnis",
+      "title": "Senior Accounting Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+      "location": "US Only",
+      "comp": "$125K-$145K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 4/35: rag, scala",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 7/10: $125,000-$145,000, clears floor",
+        "freshness 10/10: 2d old",
+        "remote 10/10: remote-first language",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "2e53aed2250d",
+      "score": 57,
+      "priority": false,
+      "company": "CrowdStrike",
+      "title": "Sr. Corporate Account Executive (Remote, NZD)",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+      "location": "Oceania",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 8/35: architect, eks, rag, saas",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 3d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "e83f26b1dd00",
+      "score": 53,
+      "priority": false,
+      "company": "NielsenIQ",
+      "title": "Senior Manager, Technical Accounting",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
+      "location": "US Only",
+      "comp": "$170K-$170K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 4/35: aws, rag, scala",
+        "domain 7/15: saas",
+        "level 12/15: senior/lead tier",
+        "comp 10/10: $170,000-$170,000, well over floor",
+        "freshness 10/10: 2d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "8559a79963ba",
+      "score": 50,
+      "priority": false,
+      "company": "Christian Tech Jobs",
+      "title": "Cybersecurity Compliance, Risk \u0026 Assurance, Director",
+      "url": "https://www.christiantechjobs.io/christian-jobs/remote-cybersecurity-compliance-risk-assurance-director-young-life-1927",
+      "location": "",
+      "comp": "$136K-$136K",
+      "day_shape": "build",
+      "source": "rss",
+      "domain": "mission",
+      "why": [
+        "stack 4/35: aws, scala",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 7/10: $136,000-$136,000, clears floor",
+        "freshness 10/10: 0d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": [
+        "check the 990: nonprofit band may be aspirational"
+      ]
+    },
+    {
+      "id": "cb68400cf4bd",
+      "score": 46,
+      "priority": false,
+      "company": "CrowdStrike",
+      "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+      "location": "Oceania",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 3/35: rag, saas",
+        "domain 13/15: mission",
+        "level 6/15: level unclear from title",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    }
+  ]
 }
