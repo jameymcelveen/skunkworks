@@ -1,59 +1,132 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-22T17:38:02.0856551+00:00",
+  "generated": "2026-12-23T17:29:14.3447611+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
-    "Seen": 144,
-    "New": 17,
-    "Rejected": 15
+    "Seen": 145,
+    "New": 33,
+    "Rejected": 28
   },
   "hits": [
     {
-      "id": "ead61ef733d8",
-      "score": 67,
+      "id": "8bffdcfff74d",
+      "score": 63,
       "priority": false,
-      "company": "Freenome",
-      "title": "Senior Manager, Software Engineering",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-      "location": "Worldwide",
-      "comp": "$286K-$286K",
+      "company": "CrowdStrike",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "location": "US Only",
+      "comp": "$160K-$260K",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 10/35: aws, azure, kubernetes, python, scala",
-        "domain 15/15: healthcare",
+        "stack 5/35: architect, llm, python, rag",
+        "domain 13/15: mission",
         "level 12/15: senior/lead tier",
-        "comp 10/10: $286,650-$286,650, well over floor",
+        "comp 10/10: $160,000-$260,000, well over floor",
         "freshness 10/10: 1d old",
         "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": []
+    },
+    {
+      "id": "c7ef7051c34f",
+      "score": 59,
+      "priority": false,
+      "company": "Reveleer",
+      "title": "Senior Product Manager, Clinical Quality",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "location": "US Only",
+      "comp": "$160K-$160K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 10/35: fhir, hl7, rag, saas, scala",
+        "domain 15/15: healthcare",
+        "level 12/15: senior/lead tier",
+        "comp 7/10: $160,000-$160,000, clears floor",
+        "freshness 10/10: 1d old",
+        "remote 3/10: hybrid",
         "ai 2/5: neutral"
       ],
       "flags": []
     },
     {
-      "id": "26804d9fd0e5",
-      "score": 63,
+      "id": "a2b1cb7a7bf5",
+      "score": 58,
       "priority": false,
-      "company": "CrowdStrike",
-      "title": "Cloud Incident Response Sr. Consultant (Remote)",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+      "company": "Mind Computing",
+      "title": "Pega Developer  (Remote Opportunity)",
+      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
       "location": "US Only",
-      "comp": "$115K-$165K",
+      "comp": "$135K-$135K",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 11/35: aws, azure, rag",
-        "domain 13/15: mission",
-        "level 12/15: senior/lead tier",
-        "comp 7/10: $115,000-$165,000, clears floor",
+        "stack 16/35: architect, ci/cd, epic, kubernetes, scala",
+        "domain 7/15: saas",
+        "level 6/15: level unclear from title",
+        "comp 7/10: $135,000-$135,000, clears floor",
         "freshness 10/10: 1d old",
-        "remote 8/10: remote",
+        "remote 10/10: remote-first language",
         "ai 2/5: neutral"
       ],
       "flags": []
+    },
+    {
+      "id": "f80f23f85788",
+      "score": 56,
+      "priority": false,
+      "company": "Christian Tech Jobs",
+      "title": "Senior Software Engineer",
+      "url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-software-engineer-angel-studios-1928",
+      "location": "",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "rss",
+      "domain": "mission",
+      "why": [
+        "stack 13/35: architect, node, rag, react, react native",
+        "domain 13/15: mission",
+        "level 12/15: senior/lead tier",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 0d old",
+        "remote 2/10: unclear",
+        "ai 2/5: neutral"
+      ],
+      "flags": [
+        "check the 990: nonprofit band may be aspirational"
+      ]
+    },
+    {
+      "id": "47e8e66877dd",
+      "score": 54,
+      "priority": false,
+      "company": "AllTrails",
+      "title": "Quality Engineer II",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "location": "US Only",
+      "comp": "$135K-$135K",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 11/35: ai agent, aws, ci/cd, python, rag, scala",
+        "domain 7/15: saas",
+        "level 6/15: level unclear from title",
+        "comp 7/10: $135,000-$135,000, clears floor",
+        "freshness 10/10: 1d old",
+        "remote 8/10: remote",
+        "ai 5/5: AI-positive language"
+      ],
+      "flags": [
+        "agentic-primary: AI fleet is the qualification here"
+      ]
     }
   ]
 }
