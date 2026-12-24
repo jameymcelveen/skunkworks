@@ -1,77 +1,31 @@
 {
   "profile": "jamey",
-  "generated": "2026-12-23T17:29:14.3447611+00:00",
+  "generated": "2026-12-24T17:23:49.6350375+00:00",
   "priority_min": 70,
   "stats": {
     "Sources": 6,
     "Seen": 145,
-    "New": 33,
-    "Rejected": 28
+    "New": 36,
+    "Rejected": 32
   },
   "hits": [
     {
-      "id": "8bffdcfff74d",
-      "score": 63,
-      "priority": false,
-      "company": "CrowdStrike",
-      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+      "id": "cdca43689624",
+      "score": 73,
+      "priority": true,
+      "company": "Vultr",
+      "title": "Principal Software Engineer Cloud Networking",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
       "location": "US Only",
-      "comp": "$160K-$260K",
+      "comp": "$400K-$400K",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 5/35: architect, llm, python, rag",
-        "domain 13/15: mission",
-        "level 12/15: senior/lead tier",
-        "comp 10/10: $160,000-$260,000, well over floor",
-        "freshness 10/10: 1d old",
-        "remote 8/10: remote",
-        "ai 5/5: AI-positive language"
-      ],
-      "flags": []
-    },
-    {
-      "id": "c7ef7051c34f",
-      "score": 59,
-      "priority": false,
-      "company": "Reveleer",
-      "title": "Senior Product Manager, Clinical Quality",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
-      "location": "US Only",
-      "comp": "$160K-$160K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 10/35: fhir, hl7, rag, saas, scala",
+        "stack 11/35: architect, aws, linux, multi-tenant, rag, scala",
         "domain 15/15: healthcare",
-        "level 12/15: senior/lead tier",
-        "comp 7/10: $160,000-$160,000, clears floor",
-        "freshness 10/10: 1d old",
-        "remote 3/10: hybrid",
-        "ai 2/5: neutral"
-      ],
-      "flags": []
-    },
-    {
-      "id": "a2b1cb7a7bf5",
-      "score": 58,
-      "priority": false,
-      "company": "Mind Computing",
-      "title": "Pega Developer  (Remote Opportunity)",
-      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
-      "location": "US Only",
-      "comp": "$135K-$135K",
-      "day_shape": "build",
-      "source": "remoteok",
-      "domain": "saas",
-      "why": [
-        "stack 16/35: architect, ci/cd, epic, kubernetes, scala",
-        "domain 7/15: saas",
-        "level 6/15: level unclear from title",
-        "comp 7/10: $135,000-$135,000, clears floor",
+        "level 15/15: principal/staff tier",
+        "comp 10/10: $400,000-$400,000, well over floor",
         "freshness 10/10: 1d old",
         "remote 10/10: remote-first language",
         "ai 2/5: neutral"
@@ -79,54 +33,75 @@
       "flags": []
     },
     {
-      "id": "f80f23f85788",
-      "score": 56,
+      "id": "12fb800c8c88",
+      "score": 66,
+      "priority": false,
+      "company": "Oportun",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "location": "Asia",
+      "comp": "not stated",
+      "day_shape": "build",
+      "source": "remoteok",
+      "domain": "saas",
+      "why": [
+        "stack 14/35: architect, aws, kubernetes, python, rag, scala",
+        "domain 13/15: mission",
+        "level 15/15: principal/staff tier",
+        "comp 4/10: not stated, ask",
+        "freshness 10/10: 1d old",
+        "remote 8/10: remote",
+        "ai 2/5: neutral"
+      ],
+      "flags": []
+    },
+    {
+      "id": "ec393b82c356",
+      "score": 46,
       "priority": false,
       "company": "Christian Tech Jobs",
-      "title": "Senior Software Engineer",
-      "url": "https://www.christiantechjobs.io/christian-jobs/remote-senior-software-engineer-angel-studios-1928",
+      "title": "IT Operations Lead",
+      "url": "https://www.christiantechjobs.io/christian-jobs/it-operations-lead-go-project-1914",
       "location": "",
       "comp": "not stated",
       "day_shape": "build",
       "source": "rss",
       "domain": "mission",
       "why": [
-        "stack 13/35: architect, node, rag, react, react native",
-        "domain 13/15: mission",
+        "stack 4/35: llm, scala",
+        "domain 15/15: healthcare",
         "level 12/15: senior/lead tier",
         "comp 4/10: not stated, ask",
-        "freshness 10/10: 0d old",
+        "freshness 4/10: 15d old",
         "remote 2/10: unclear",
-        "ai 2/5: neutral"
+        "ai 5/5: AI-positive language"
       ],
       "flags": [
         "check the 990: nonprofit band may be aspirational"
       ]
     },
     {
-      "id": "47e8e66877dd",
-      "score": 54,
+      "id": "05796c0d984c",
+      "score": 45,
       "priority": false,
-      "company": "AllTrails",
-      "title": "Quality Engineer II",
-      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-      "location": "US Only",
-      "comp": "$135K-$135K",
+      "company": "CrowdStrike",
+      "title": "Implementation Engineer - Identity Threat Detection \u0026 Response (Remote, IND)",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "location": "Asia",
+      "comp": "not stated",
       "day_shape": "build",
       "source": "remoteok",
       "domain": "saas",
       "why": [
-        "stack 11/35: ai agent, aws, ci/cd, python, rag, scala",
-        "domain 7/15: saas",
+        "stack 7/35: aws, azure, python, rag, scala",
+        "domain 13/15: mission",
         "level 6/15: level unclear from title",
-        "comp 7/10: $135,000-$135,000, clears floor",
+        "comp 4/10: not stated, ask",
         "freshness 10/10: 1d old",
-        "remote 8/10: remote",
-        "ai 5/5: AI-positive language"
+        "remote 3/10: hybrid",
+        "ai 2/5: neutral"
       ],
-      "flags": [
-        "agentic-primary: AI fleet is the qualification here"
-      ]
+      "flags": []
     }
   ]
 }
